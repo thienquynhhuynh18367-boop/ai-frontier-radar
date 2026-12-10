@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "source": "arxiv",
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15207",
+      "url": "https://arxiv.org/abs/2612.15207",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Rank Directions Matter: Retaining, Reallocating, and Reactivating LoRA Directions for Continual Learning",
+        "summary": "Continual learning (CL) requires models to learn from sequential tasks while preserving knowledge acquired from earlier tasks. Low-rank adaptation (LoRA) adapts foundation models parameter-efficiently, yet sequentially updating a shared adapter can overwrite earlier knowledge, whereas accumulating task-specific components increases storage and may require component routing at inference. Within a shared adapter, LoRA's rank-one decomposition lets us select a fixed number of active directions from a persistent pool. Under this global budget, preserving important directions shrinks trainable capacity as module demands shift, while deactivating unselected directions removes the gradients needed to assess their relevance to subsequent tasks. We formulate continual LoRA as temporal role allocation and propose $\\mathrm{R}^3$-LoRA, which Retains, Reallocates, and Reactivates directions. It retains historically important directions, scores active candidates using history and current-task sensitivity, and scores inactive candidates using module-conditioned evidence. Both groups then compete globally for the remaining slots across modules. $\\mathrm{R}^3$-LoRA stores no past training examples and uses a single shared adapter without task-dependent routing at inference. Experiments on CLIP-based class-incremental learning and multimodal continual instruction tuning demonstrate improved continual performance, with reduced adaptation storage and efficient merged inference in the latter setting.",
+        "authors": [
+          "Hao Yu",
+          "Quan Cheng",
+          "Lijun Zhang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-09T15:59:30.000Z",
+        "updatedAt": "2026-12-09T15:59:30.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15196",
+      "url": "https://arxiv.org/abs/2612.15196",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles",
+        "summary": "In recent years, many machine learning and deep learning based intrusion detection systems (IDS) for Unmanned Aerial Vehicle (UAV) networks have been proposed. However, most of these models require large labeled datasets to achieve high performance and struggle to adapt to unseen threats. To address these challenges, our research introduces a novel approach by an instruction-tuned large language model (LLM) for UAV intrusion detection. To the best of our knowledge, this represents the first application of parameter-efficient instruction-tuning for multi-class attack classification on the real-world UAV-ID dataset. To achieve this, we serialize tabular network traffic data, which includes denial-of-service, Replay, Evil Twin, and false data injection threats into descriptive text prompts. These prompts are used to instruction-tune LLM, creating a novel LLM-IDS framework. The resulting LLM-IDS system shows strong data efficiency, achieving an 84.54% F1-score when fine-tuned on a limited training subset of 5,000 labeled samples drawn from the UAV-ID dataset. This performance significantly outperforms state-of-the-art (SOTA) machine learning-based baselines even when these baselines use twice the data. As such, our LLM-IDS establishes a new SOTA benchmark, highlighting the instruction-tuning paradigm for creating data-efficient IDS.",
+        "authors": [
+          "Cong Chi Nguyen",
+          "Tuan-Cuong Vuong",
+          "Mai Xuan Trang",
+          "Huan Vu",
+          "Vu-Duc Ngo",
+          "Thien Van Luong"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CR"
+        ],
+        "submittedAt": "2026-12-09T15:54:29.000Z",
+        "updatedAt": "2026-12-09T15:54:29.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15190",
+      "url": "https://arxiv.org/abs/2612.15190",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Pac{ì}MT: Advancing Machine Translation for Underserved Eastern Lombard",
+        "summary": "Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{ì}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available data from dictionaries, sayings, a Gospel translation, and 27k untranslated sentences. We compare eight LLMs with seven prompting strategies, and four model types trained on gold data, on our own back-translations, and on translations by the best LLM. Our own back-translation gives most of the gain from authentic text; LLM translations into Lombard add the rest. Two students, ByT5 (60.2 chrF++) and a 23M-parameter character model (58.4), outperform the LLM setup that created their data (57.3), and the character model outperforms a fine-tuned NLLB 27 times its size; the best LLM setup, with examples from the benchmark, reaches 65.0. Two native speakers rank the systems as chrF++ does and cannot distinguish ByT5 from the LLM given benchmark examples. Finally, for the three features we examine, the forms the systems write follow the description given to the LLM, and the students keep them. We release the relevant code, models, and data.",
+        "authors": [
+          "Edoardo Signoroni",
+          "Pavel Rychlý"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-09T15:50:56.000Z",
+        "updatedAt": "2026-12-09T15:50:56.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15189",
+      "url": "https://arxiv.org/abs/2612.15189",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants",
+        "summary": "Language-model routing must match model capabilities to task demands that may be unclear from the latest user message in multi-turn conversations. We introduce CoSTA (Conversation State-aware Tier Assignment), which uses a fine-tuned open-weight router to select one of four ordered model tiers before the assistant generates its response. Inputs include the current user message, summaries of earlier turns and tool activity, previously used tool names, and conversation turn count. We label 8,047 enterprise-assistant turns using five language-model judge majority vote and fine-tune 15 open-weight models with Low-Rank Adaptation (LoRA) separately on the latest message alone and on conversation context. In single-run comparisons, conversation context yields higher tier-label accuracy than latest-message-only input for 13 of 15 models. For broader evaluation, we develop a 6,000-example synthetic benchmark generated by an LLM using real enterprise examples to reflect task patterns and complexity, labeled by five-judge majority vote and open-sourced together with three models fine-tuned on it. To assess routing errors and cost jointly, we introduce the bounded, price-scale-invariant Cost-Adjusted Routing Score (CARS). In offline replay against two deployed routers, CoSTA using raw previous-turn input exceeds the untuned production router's tier-label accuracy by 16.7 percentage points, with higher CARS and lower estimated cost.",
+        "authors": [
+          "Bhavyaa Goyal",
+          "Kartik Basavaraj Angadi",
+          "Wiktor Sobanski",
+          "Sourav Verma",
+          "Hooman Sedghamiz",
+          "Knarig Arabshian",
+          "Sadegh Mohammadi"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-09T15:50:26.000Z",
+        "updatedAt": "2026-12-09T15:50:26.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15175",
+      "url": "https://arxiv.org/abs/2612.15175",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
+        "summary": "Contrastive Language-Image Pre-training (CLIP) compares L2-normalized features, discarding their pre-normalized norms from cross-modal matching. These discarded norms, however, may still be informative; we observe that retrieval failures anchored by low-norm images tend to drift toward weakly related captions, whereas those anchored by high-norm images still describe similar scenes. As a modeling choice, we read this norm as a concentration and propose vMF-CLIP, which represents each embedding as a von Mises-Fisher distribution: its mean direction preserves the semantic content, and its norm is learned into a concentration channel that sets the distribution's sharpness. The two distributions of an image-text pair are then compared through a probability product kernel, which incorporates both direction and concentration into contrastive learning. Our closed-form analysis suggests a chain from the reused norms to retrieval behavior: the norms determine a pair-specific local score sensitivity that acts as an effective inverse temperature; a higher query-side sensitivity sharpens the retrieval distribution; and a sharper distribution is expected to retrieve more reliably. Experiments first show that, under its probability product kernel score, vMF-CLIP improves retrieval over standard CLIP. We then find that the behavior of trained models is consistent with each link of the theoretical chain. Finally, we show that the learned concentrations provide a low-cost signal for ranking retrieved pairs by reliability.",
+        "authors": [
+          "Shota Sato",
+          "Hajime Kiyama",
+          "Tosho Hirasawa",
+          "Mamoru Komachi"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CV"
+        ],
+        "submittedAt": "2026-12-09T15:42:50.000Z",
+        "updatedAt": "2026-12-09T15:42:50.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15174",
+      "url": "https://arxiv.org/abs/2612.15174",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction",
+        "summary": "Data attribution quantifies the contribution of individual training examples to a model's predictions. We approach this problem from the angle of uncertainty reduction: we measure the influence of a training example on a query as the change in predictive uncertainty that its removal causes. We decompose this change into an epistemic part, reflecting how much the example informs the model about the structure of a problem, and an aleatoric part, reflecting how much it informs the model about ambiguity between alternative answers to a query. We define the total, aleatoric, and epistemic influences through leave-one-out retraining and derive closed-form Laplace approximations that extend influence functions. In synthetic problems, a ResNet-9 on CIFAR-10, and a GPT-2 language model trained on Wikipedia, we find that the components carry substantially different signals. Most notably, we find that for ambiguous queries, the aleatoric and epistemic influences can partially cancel in the total, and the aleatoric component reveals which training examples support the alternative answers underlying the ambiguity.",
+        "authors": [
+          "Johannes Gabriel Sindlinger",
+          "Nils Grünefeld",
+          "Anna Rogers",
+          "Jes Frellsen",
+          "Christian Hardmeier"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-09T15:42:06.000Z",
+        "updatedAt": "2026-12-09T15:42:06.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15170",
+      "url": "https://arxiv.org/abs/2612.15170",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+        "summary": "Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently. Some recover residual scale in the first block, while others stay near the normalization floor until a later context-mixing block. The value of the current-token gate organizes this split. A SiLU or linear gate closes as the input shrinks, blocks the historical context and amplifies the gradient, whereas a sigmoid gate stays half open and recovers at once, a pattern that holds across all four readout operators we test. Restoring the forward gate value removes up to twenty orders of magnitude of the amplification, against at most five for cutting its derivative. Because a visual feature enters the shared decoder at an image-dependent position, the same collapse also decides how the gradient returns to the visual connector and to the language decoder that reads it.",
+        "authors": [
+          "Boyuan Sun",
+          "Xin Liu",
+          "Bo-Wen Yin",
+          "Modi Jin",
+          "Derek Li",
+          "Bryan Dai",
+          "Chi Liu"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-09T15:38:54.000Z",
+        "updatedAt": "2026-12-09T15:38:54.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15167",
+      "url": "https://arxiv.org/abs/2612.15167",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+        "summary": "Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent access policies. These systems are exposed to attacks through retrieval, identity ambiguity, workflow misuse, authorization bypass, indirect prompt injection, and multi-turn elicitation. Increasingly adaptive attackers target specific deployments and evolve based on the systems responses. Our position is that static benchmarks are necessary but structurally insufficient evidence of security posture for PHI-handling medical agents, and that these agents require dynamic evaluation, which tests them with adaptive attackers on the actual deployment and is refreshed as the system changes. Static benchmarks with fixed attackers miss adaptive attacks, those with generic targets miss deployment-specific attack pathways, and their scores decay through contamination. Regulations such as HIPAA, GDPR, and the EU AI Act, along with FDA lifecycle oversight, do not prescribe a test method, but do require continuing evidence that safeguards remain effective. Further, we propose an evaluation ladder that keeps static benchmarks as the baseline and applies dynamic evaluation to higher-risk PHI deployments, with the dual objective of low unauthorized disclosure and high authorized task completion.",
+        "authors": [
+          "Harini Dandu",
+          "Varun Vankineni"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CR",
+          "cs.CY"
+        ],
+        "submittedAt": "2026-12-09T15:35:58.000Z",
+        "updatedAt": "2026-12-09T15:35:58.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15159",
+      "url": "https://arxiv.org/abs/2612.15159",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+        "summary": "Many complex optimization problems decompose into coupled subproblems, and cooperative coevolution (CC) exploits this structure through decomposition and resource allocation. Contribution-based CC favors subproblems with high recent gains, although recent gain may underestimate delayed value that can disappear before it becomes observable. We use fairness in CC as an opportunity-protection principle with three dimensions: ownership, order, and share. On a constructed pseudo-Boolean family under blockwise single-bit local search with neutral acceptance, we show that self-ownership of a critical shared variable creates a scheduler-independent lock-in risk; topological victim-first sequencing protects acyclic cross-ownership under the stated defense and completion conditions; and, for the standard last-batch estimator and the broader score-dominance class analyzed, contribution-greedy scheduling requires $2^{Ω(n^{2/5})}$ evaluations, whereas a minimum-service scheduler reaches the optimum in $Θ(n\\ln n)$ evaluations with high probability using an asymptotically vanishing protected share. Controlled experiments match the predicted mechanisms. On 186 public maximum-weight independent set instances, an order-aware portfolio scheduler improves the median objective by 1.14% over full-budget contribution-greedy. A case study on a large language model (LLM)-based multi-agent system further shows that minimum-service protection improves held-out performance over recent-gain allocation.",
+        "authors": [
+          "Shengchang Li",
+          "Hao Dai",
+          "Peilan Xu"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.NE"
+        ],
+        "submittedAt": "2026-12-09T15:33:03.000Z",
+        "updatedAt": "2026-12-09T15:33:03.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15137",
+      "url": "https://arxiv.org/abs/2612.15137",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+        "summary": "We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to faithful adherence to user-specified constraints, judgments grounded in the original source text, and verifiable supporting evidence. In this report, we trace the development journey from a 12-week patent attorney study to domain-specific technical tailoring, controlled evaluation, and real-world validation through a closed beta. We demonstrate how expert-identified requirements informed system design and how technical performance was evaluated against established baselines. Finally, we examine the agent's practical utility through real-world use and feedback from patent practitioners.",
+        "authors": [
+          "Inhyuk Cho",
+          "Ji Yong Cho",
+          "Sungik Choi",
+          "Jaeyeon Kihm",
+          "Geon-Hyeong Kim",
+          "Jaeyoung Kim",
+          "Jihyuk Kim",
+          "Juyeon Kim",
+          "Yu Jin Kim",
+          "Moontae Lee",
+          "Joongbo Shin",
+          "June Yong Yang",
+          "Kanghoon Yoon",
+          "Daeseong Kim",
+          "Jimin Park",
+          "Kyungjae Yoo"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.HC",
+          "cs.IR"
+        ],
+        "submittedAt": "2026-12-09T15:21:39.000Z",
+        "updatedAt": "2026-12-09T15:21:39.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15133",
+      "url": "https://arxiv.org/abs/2612.15133",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
+        "summary": "Large language models (LLMs) encode knowledge in shared parameters and may access external resources at inference time, complicating the identification and delineation of protected objects. Knowledge access control (KAC) governs access to this knowledge and the use of model capabilities according to subject permissions and runtime context. We develop an end-to-end analytical framework spanning authorization, authentication, enforcement, and auditing, and organize existing methods into six approaches: parameter and representation control, prompt-based control, authorization decisions, permission-conditioned fine-tuning, permission-aware output control, and retrieval-pipeline control. We synthesize their security properties, authorized utility, deployment trade-offs, and evaluation methods. Open challenges include knowledge boundary characterization, verifiable authorization enforcement, dynamic permission management, adversarial robustness, and comparable evaluation.",
+        "authors": [
+          "Yi Sun",
+          "Yu Zheng",
+          "Zhengya Wu",
+          "Kun Ding",
+          "Xinjian Ma",
+          "Wenning Hao",
+          "Yujian Zhang"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CR"
+        ],
+        "submittedAt": "2026-12-09T15:19:43.000Z",
+        "updatedAt": "2026-12-09T15:19:43.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15131",
+      "url": "https://arxiv.org/abs/2612.15131",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
+        "summary": "Vision-Language Models (VLMs) have demonstrated remarkable semantic understanding. Yet, their reliance on discrete linguistic tokens fundamentally bottlenecks performance on vision-centric tasks that demand fine-grained perceptual understanding, such as spatial localization, depth estimation, and detailed visual recognition. Recent advances in latent reasoning attempt to mitigate this by operating in continuous spaces. However, current latent methods either lack meaningful visual representations or adopt fixed reasoning templates that generate a predetermined set of visual tokens regardless of the input task. To overcome these limitations, we propose MIRA (Multimodal Interleaved Reasoning with Adaptive Visual Tokens), a novel framework that augments the conventional text vocabulary with continuous visual latent tokens distilled from vision foundation models. Our generated sequences seamlessly alternate between text and visual tokens, forming an interpretable interleaved reasoning chain. We further introduce Interleaved Reasoning Policy Optimization (IRPO), which incentivizes the model to actively select task-relevant visual tokens while preserving perceptual fidelity. Extensive evaluations demonstrate that MIRA significantly improves spatial and functional reasoning capabilities across diverse vision-centric benchmarks.",
+        "authors": [
+          "Kuei-Chun Wang",
+          "Hung-Kai Chung",
+          "Chang-Hsun Wu",
+          "Yu-Yang Sheng",
+          "Chi-Pin Huang",
+          "Yu-Chiang Frank Wang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-09T15:16:40.000Z",
+        "updatedAt": "2026-12-09T15:16:40.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15129",
+      "url": "https://arxiv.org/abs/2612.15129",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
+        "summary": "Parallel paper generation (PPG) aims to automatically produce multiple exam papers that are distinct in content yet equivalent in assessment quality, a task increasingly important in smart education. Existing methods largely rely on metaheuristic optimization or deep knowledge tracing, but they treat students, questions, and knowledge as isolated components and overlook rich inter- and intra-layer interactions. As a result, they struggle to guarantee multi-level equivalence across generated papers. To address this, we propose GRL-EPG, a heterogeneous graph-based reinforcement learning framework that unifies student-question-knowledge modeling and multi-objective exam paper generation (EPG). Specifically, we construct a heterogeneous graph using student-question interactions, question-knowledge mappings, and knowledge texts. A multi-layer graph attention network aggregates cross-layer information, and a reinforcement learning agent jointly optimizes four key objectives when generating exam papers: difficulty, validity, rationality, and discrimination. Building on this framework, we design a PPG algorithm that replaces questions via natural knowledge-linked subsets, enhancing structural parallelism across exam papers. With introduction of reliability, we propose other three new indicators: knowledge distribution entropy, knowledge frequency quotient, and connected components entropy, to provide a comprehensive evaluation framework which assesses equivalence across four levels: group, individual, knowledge, and problem. Extensive experiments on three real-world datasets demonstrate that GRL-EPG achieves state-of-the-art performance while maintaining strong multi-level equivalence. Analysis further reveals how the model balances trade-offs among potentially conflicting exam",
+        "authors": [
+          "Zhizezhang Gao",
+          "Jiaqi Liu",
+          "Kaixuan Li",
+          "Mohammed Saqr",
+          "Xia Sun",
+          "Jun Feng"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-09T15:14:13.000Z",
+        "updatedAt": "2026-12-09T15:14:13.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15118",
+      "url": "https://arxiv.org/abs/2612.15118",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "How Native Are Native Vision-Language Models?",
+        "summary": "Native vision-language models (VLMs) feed image patches directly into a language model instead of using a separate vision encoder, but they still trail encoder-based VLMs. Efforts to close this gap mostly aim to make the language model a better encoder. We ask whether the gap remains when the two are built from the same weights and data. In public native VLMs, text reads the image mainly in the middle layers, even in models that encode the image much earlier. Because these models also differ in data and scale, we build a native and an encoder-based VLM from the same learned layers, parameters and data. The encoder-based VLM still performs better, and changing how text attends to the image does not close the gap. Instead, our results point to depth. When visual encoding spans most of the layers, it competes with reading for the same depth, because each job needs substantial depth of its own. Cutting either job short in the encoder-based model brings it back toward the native model. Future native VLMs should therefore budget depth for both jobs, rather than only improve the encoder.",
+        "authors": [
+          "Yiming Liu",
+          "Linjie Li",
+          "Jiawei Gu",
+          "Shuai Liu",
+          "Yuhui Zhang",
+          "Qixin Xu",
+          "Serena Yeung-Levy",
+          "Ranjay Krishna"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CV"
+        ],
+        "submittedAt": "2026-12-09T15:08:42.000Z",
+        "updatedAt": "2026-12-09T15:08:42.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15113",
+      "url": "https://arxiv.org/abs/2612.15113",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+        "summary": "Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon multi-turn interactions. We find that agents can correctly recognize authorization policies, while leakage persists even when the correct decisions are explicitly provided during generation. We further investigate this gap through counterfactual historical interventions, holding the current principal, policy, and query fixed while varying only protected information from earlier authorized interactions. Our results demonstrate that protected historical information can causally influence responses to unauthorized principals despite correct decisions. We argue that the key challenge lies not merely in recognizing authorization states, but in ensuring that current access restrictions reliably constrain the influence of protected historical information on generation. We propose Policy-Gated Prefill Value Routing (PGVR), a training-free inference-time method that leverages trusted authorization policies and historical resource provenance to selectively gate cached Value contributions from unauthorized sources. We further introduce L-Muse, a long-horizon evaluation protocol for access control in persistent multi-user interactions. Experiments show that PGVR substantially reduces disclosures of predefined private content while maintaining authorized-task utility.",
+        "authors": [
+          "Yuhang Wang",
+          "Zhenxing Niu",
+          "Haichang Gao"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-09T15:07:01.000Z",
+        "updatedAt": "2026-12-09T15:07:01.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.15112",
+      "url": "https://arxiv.org/abs/2612.15112",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+        "summary": "Federated learning is proposed for training GUI agents because users' screens and keystrokes stay on their devices; we ask what the shared model and the server can still read. Across a three-platform federated split with 9 to 99 clients, two vision-language backbones and the logs of 83 real users, we find that GUI agents memorise what users type, not what they see. A typed secret ranks first among 101 candidates in its owner's model in 54 of 54 cases, while the same secret copied from the task, shown on the screen or left in the action history is indistinguishable from one never trained on. One property of gradient training explains this: the push a token receives vanishes as the model comes to predict it, so only output the agent cannot predict from its input is memorised. Federated averaging dilutes this memory for users of the global model, but not for the server, which sees each client's update and, from single-row gradients or a replay of the round, can read inputs as well. Because the tokens at risk are those a public model finds unlikely, a client can find them before training. On the three-platform split, leaving them out of the loss removed all 17 secrets planted ten times from the global model's top five (11-13 undefended) at no step-success cost beyond retraining noise, whereas dropping all typed text costs 15 points on typing steps and record-level DP-SGD at $\\varepsilon = 8$ costs 13 points on one client.",
+        "authors": [
+          "Qijia Chen",
+          "Tianjian Hao",
+          "Yuanbing Ouyang",
+          "Pritom Kumar Das",
+          "Pan Hui",
+          "Giulio Jacucci"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CR"
+        ],
+        "submittedAt": "2026-12-09T15:06:49.000Z",
+        "updatedAt": "2026-12-09T15:06:49.000Z"
+      }
+    }
+  ]
+}

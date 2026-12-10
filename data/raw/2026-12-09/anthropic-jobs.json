@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "source": "anthropic-jobs",
+  "items": [
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5390765008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Applied AI Architect, Industries",
+        "location": "London, UK",
+        "updatedAt": "2026-12-09T12:13:59.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5413576008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5413576008",
+      "collectedAt": "2026-12-10T14:24:02.234Z",
+      "data": {
+        "title": "Product Manager, Safeguards (Account Integrity & Abuse) ",
+        "location": "San Francisco, CA | New York City, NY",
+        "updatedAt": "2026-12-08T18:58:52.000Z"
+      }
+    }
+  ]
+}
