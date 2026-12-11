@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "source": "arxiv",
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.16984",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "collectedAt": "2026-12-11T14:58:46.311Z",
+      "data": {
+        "title": "Can Coding Agents Build Search Engines?",
+        "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
+        "authors": [
+          "Jianlyu Chen",
+          "Bingyu Yan",
+          "Haoran Jin",
+          "Niklas Muennighoff",
+          "Jianjin Zhang",
+          "Nan Wang",
+          "Jiahao Wang",
+          "Lei Xiong",
+          "Siqi Bao",
+          "Chaozhuo Li",
+          "Qiwei Ye",
+          "Defu Lian",
+          "Zheng Liu"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.IR"
+        ],
+        "submittedAt": "2026-12-10T15:59:56.000Z",
+        "updatedAt": "2026-12-10T15:59:56.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.16981",
+      "url": "https://arxiv.org/abs/2612.16981",
+      "collectedAt": "2026-12-11T14:58:46.311Z",
+      "data": {
+        "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+        "summary": "Generative agents have demonstrated promising fidelity in simulating human behavior on lab experiments and surveys. But can such agents sustain coherent lives and psychological responses across an entire simulated town with real-world complexity? We introduce Concordia Island, a scalable, open-ended sandbox world in which hundreds of agents autonomously live, work, socialize, and adapt to significant life events. To systematically evaluate these simulations, we present a comprehensive evaluation suite for synthetic psychology. This suite integrates validated psychometric instruments for measuring emotion, personality, and life satisfaction with open-ended reflections about meaning and identity to audit the validity of agents' constructed inner experiences. We organize our evaluation around three classes of metrics: 1. longitudinal tracking of agent baselines and their responses to exogenous shocks such as job displacement, 2. psychometric reliability and validity and 3. automated qualitative analysis combining framework-driven auditing and inductive thematic coding to systematically evaluate the large simulation artifacts that are produced. Across a model comparison spanning agent decision-logics and base LLMs, we demonstrate that some model combinations produce self-reports with partial similarity to human emotional structure, context-appropriate emotional responses to life events, and meaningful individual differences, while also revealing systematic failure modes such as unrealistic attractor basins in long-run simulations.",
+        "authors": [
+          "Logan Cross",
+          "Stephanie C. Y. Chan",
+          "Davide Paglieri",
+          "Brian Eoff",
+          "Krishna Somandepalli",
+          "Adam Bales",
+          "Matija Franklin",
+          "William A Cunningham",
+          "Sasha Vezhnevets",
+          "Joel Z. Leibo"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.MA"
+        ],
+        "submittedAt": "2026-12-10T15:56:36.000Z",
+        "updatedAt": "2026-12-10T15:56:36.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.16976",
+      "url": "https://arxiv.org/abs/2612.16976",
+      "collectedAt": "2026-12-11T14:58:46.311Z",
+      "data": {
+        "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+        "summary": "Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&amp;E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended image-grounded questions. It covers 11 pathology modalities organized into four visual-evidence groups and 15 tasks spanning Perception, Diagnosis, and Clinical Decision Support. To enable scalable construction with continuous quality control, we develop PathVQALoop, a feedback-driven agentic framework that automatically incorporates audit feedback to iteratively improve QA construction. Evaluation of 11 MLLMs and three medical agents shows that Gemini-3.1-Pro achieves the highest overall score of 58.20%. Model rankings vary substantially across modalities and tasks, while all evaluated systems perform better on Perception than on Diagnosis. These findings demonstrate that H&amp;E-centered evaluation and pooled scores alone cannot adequately characterize the pathology capabilities of MLLMs.",
+        "authors": [
+          "Xinheng Lyu",
+          "Wenting Chen",
+          "Junjie Zhou",
+          "Meidan Ding",
+          "Le Lu",
+          "Sen Yang",
+          "Xiangjian He",
+          "Linlin Shen"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ],
+        "submittedAt": "2026-12-10T15:53:53.000Z",
+        "updatedAt": "2026-12-10T15:53:53.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.16973",
+      "url": "https://arxiv.org/abs/2612.16973",
+      "collectedAt": "2026-12-11T14:58:46.311Z",
+      "data": {
+        "title": "Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits",
+        "summary": "Equivalence checking is a critical component of quantum computing toolchains, ensuring that compilation and optimization transformations preserve the functionality of quantum circuits. Although such transformations may substantially modify the circuit structure, the implemented unitary operation must remain unchanged. A state-of-the-art approach to equivalence checking propagates gates from two circuits toward a central identity representation using decision diagrams. While benefiting from potentially compact intermediate representations, the performance is highly dependent on the selection of the gates during the propagation. That approach selects the gates based on simple greedy heuristics, which may be suboptimal and eventually lead to representation blow-up. Moreover, to avoid combinatorial explosion, the choice is limited to the selection between only two gates at a time. In this work, we propose a general gate-selection framework that replaces the greedy heuristics with a reinforcement-learned policy and allows to select from more than two gates. The agent learns a policy that minimizes the growth of intermediate representations, thereby mitigating the representation blow-up that commonly limits scalability. Furthermore, we introduce a preprocessing technique that eliminates locally equivalent circuit regions in simple cases prior to invoking our more expensive global approach. Experimental results on a diverse set of quantum circuit benchmarks demonstrate that the proposed method allows to overcome memory bottlenecks.",
+        "authors": [
+          "Suhaib Al-Rousan",
+          "Christian Schilling",
+          "Max Tschaikowski",
+          "Kim Guldstrand Larsen"
+        ],
+        "categories": [
+          "cs.ET",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-10T15:53:01.000Z",
+        "updatedAt": "2026-12-10T15:53:01.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.16954",
+      "url": "https://arxiv.org/abs/2612.16954",
+      "collectedAt": "2026-12-11T14:58:46.311Z",
+      "data": {
+        "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+        "summary": "Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion. However, existing fusion methods often adapt model weights within predefined workflows, limiting autonomous control over the fusion process. To address this limitation, we introduce WindSage, an agentic framework that leverages multiple forecasting models as tool experts and formulates their fusion as a sequential decision-making task. WindSage adopts a two-stage learning approach grounded in numerical forecast supervision, without external teacher-generated decision demonstrations. The first stage establishes foundational tool-use capabilities by teaching a large language model to assign hourly fusion weights from historical power, meteorological information, and expert forecasts. The second stage iteratively refines the policy using the agent's own execution outcomes, learning autonomous fusion decisions that integrate state awareness, historical memory retrieval, and candidate review. Experiments across six wind power stations show that WindSage achieves average MAE and RMSE reductions of 6.66% and 5.40% relative to the best single expert, and 5.79% and 4.88% relative to the best agentic baseline, respectively. WindSage also achieves lower inference latency and peak GPU memory usage than all evaluated agentic baselines.",
+        "authors": [
+          "Wuyang Zhang",
+          "Xiaoning Yu",
+          "Jiahui Huang",
+          "Qi Wang",
+          "Hongwei Zhao",
+          "Lei Liu",
+          "Bin Li"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-10T15:41:02.000Z",
+        "updatedAt": "2026-12-10T15:41:02.000Z"
+      }
+    }
+  ]
+}
