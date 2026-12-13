@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "source": "anthropic-jobs",
+  "items": [
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5390774008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Manager, Applied AI Engineer Specialists",
+        "location": "London, UK",
+        "updatedAt": "2026-12-11T21:12:20.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5504455008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Product Manager, Compute",
+        "location": "San Francisco, CA | New York City, NY",
+        "updatedAt": "2026-12-11T18:39:10.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5495262008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Staff Forward Deployed Engineer, Life Sciences",
+        "location": "San Francisco, CA | New York City, NY",
+        "updatedAt": "2026-12-11T21:45:53.000Z"
+      }
+    }
+  ]
+}

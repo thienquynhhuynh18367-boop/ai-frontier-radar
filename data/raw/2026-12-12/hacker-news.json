@@ -1,0 +1,3022 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "source": "hacker-news",
+  "items": [
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855390",
+      "url": "https://news.ycombinator.com/item?id=50855390",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+        "originalUrl": "https://twitter.com/jcenters/status/2131159012800626885",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
+        "publishedAt": "2026-12-11T16:36:22.000Z",
+        "points": 519,
+        "comments": 356,
+        "author": "tosh",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855401",
+      "url": "https://news.ycombinator.com/item?id=50855401",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: I found a use for the Touch Bar – my Claude and Codex limits",
+        "originalUrl": "https://github.com/Genesius001/touchbar-layers",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855401",
+        "publishedAt": "2026-12-11T16:37:08.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "Ivan_Tgr",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855546",
+      "url": "https://news.ycombinator.com/item?id=50855546",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Turkey's TÜBİTAK releases Bilge: open Turkish-first LLMs that think in Turkish",
+        "originalUrl": "https://www.bilge.gov.tr/home/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855546",
+        "publishedAt": "2026-12-11T16:47:09.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "bitigchi",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855787",
+      "url": "https://news.ycombinator.com/item?id=50855787",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
+        "originalUrl": "https://github.com/stoyan-stoyanov/openbotpolice",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855787",
+        "publishedAt": "2026-12-11T17:00:41.000Z",
+        "points": 4,
+        "comments": 0,
+        "author": "spstoyanov",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855794",
+      "url": "https://news.ycombinator.com/item?id=50855794",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Things I Find Dumb About llms.txt",
+        "originalUrl": "https://toast.al/posts/techlore/2026-12-09_llms-txt-wtf/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855794",
+        "publishedAt": "2026-12-11T17:01:06.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "speckx",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855796",
+      "url": "https://news.ycombinator.com/item?id=50855796",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Allhands.fun – casual games for remote team breaks (no signup)",
+        "originalUrl": "https://www.allhands.fun/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855796",
+        "publishedAt": "2026-12-11T17:01:24.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "devins",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855859",
+      "url": "https://news.ycombinator.com/item?id=50855859",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855859",
+        "publishedAt": "2026-12-11T17:05:52.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "odig",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50855968",
+      "url": "https://news.ycombinator.com/item?id=50855968",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "originalUrl": "https://arxiv.org/abs/2509.24372",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
+        "publishedAt": "2026-12-11T17:12:56.000Z",
+        "points": 224,
+        "comments": 42,
+        "author": "mrkn1",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856009",
+      "url": "https://news.ycombinator.com/item?id=50856009",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Anthropic co-founder Tom Brown to donate shares to children via Trump accounts",
+        "originalUrl": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856009",
+        "publishedAt": "2026-12-11T17:15:35.000Z",
+        "points": 4,
+        "comments": 1,
+        "author": "brandonb",
+        "matchedQueryIds": [
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856021",
+      "url": "https://news.ycombinator.com/item?id=50856021",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Reconstructing Anthropic's Research Agent System for the Riemann Hypothesis",
+        "originalUrl": "https://github.com/kevins981/levent_agent_reconstruct",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856021",
+        "publishedAt": "2026-12-11T17:16:23.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "kevinsong981",
+        "matchedQueryIds": [
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856196",
+      "url": "https://news.ycombinator.com/item?id=50856196",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Claude struggles to lie in a hidden role game and GPT shines",
+        "originalUrl": "https://silicoase.com/research/strawberry",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856196",
+        "publishedAt": "2026-12-11T17:28:31.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "connachermurphy",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856501",
+      "url": "https://news.ycombinator.com/item?id=50856501",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Get OpenAI's Patented Scrolling",
+        "originalUrl": "https://kylestanfield.com/gpt-scroll/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856501",
+        "publishedAt": "2026-12-11T17:49:28.000Z",
+        "points": 5,
+        "comments": 1,
+        "author": "kylestanfield",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856773",
+      "url": "https://news.ycombinator.com/item?id=50856773",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: Should I opt out of arbitration in these TOS changes?",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856773",
+        "publishedAt": "2026-12-11T18:11:08.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "lacoolj",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856791",
+      "url": "https://news.ycombinator.com/item?id=50856791",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+        "originalUrl": "https://github.com/A79-ai/ampup-memory",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856791",
+        "publishedAt": "2026-12-11T18:12:12.000Z",
+        "points": 13,
+        "comments": 9,
+        "author": "irodov_rg",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856927",
+      "url": "https://news.ycombinator.com/item?id=50856927",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "A world atlas of law in Lean 4",
+        "originalUrl": "https://lszoszk.github.io/lean-law-map/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856927",
+        "publishedAt": "2026-12-11T18:21:14.000Z",
+        "points": 2,
+        "comments": 1,
+        "author": "ruycer",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50856971",
+      "url": "https://news.ycombinator.com/item?id=50856971",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "A voxel planet game: E=mc^2",
+        "originalUrl": "https://www.emc2.garden/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50856971",
+        "publishedAt": "2026-12-11T18:24:19.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "forteaux",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857048",
+      "url": "https://news.ycombinator.com/item?id=50857048",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Are AI code reviews making our codebases worse?",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857048",
+        "publishedAt": "2026-12-11T18:30:47.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "GertLH",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857223",
+      "url": "https://news.ycombinator.com/item?id=50857223",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "I Built Claude Code. Here's Where I Think A.I. Is Headed",
+        "originalUrl": "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857223",
+        "publishedAt": "2026-12-11T18:44:00.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "ExMachina73",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857351",
+      "url": "https://news.ycombinator.com/item?id=50857351",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: 3D sun exposure simulation for the Netherlands",
+        "originalUrl": "https://en.zonneuren.nl/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857351",
+        "publishedAt": "2026-12-11T18:52:24.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "zonneuren",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857376",
+      "url": "https://news.ycombinator.com/item?id=50857376",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: NightChapter, an audiobook player that shows where you fell asleep",
+        "originalUrl": "https://apps.apple.com/us/app/nightchapter-sleep-audiobooks/id6824665083",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857376",
+        "publishedAt": "2026-12-11T18:54:11.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "142Percent",
+        "matchedQueryIds": [
+          "claude",
+          "openai"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857431",
+      "url": "https://news.ycombinator.com/item?id=50857431",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "GPT-6.3 Astra",
+        "originalUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
+        "publishedAt": "2026-12-11T18:57:48.000Z",
+        "points": 1731,
+        "comments": 984,
+        "author": "sfkgtbor",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857478",
+      "url": "https://news.ycombinator.com/item?id=50857478",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "GPT-6.3-Astra",
+        "originalUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857478",
+        "publishedAt": "2026-12-11T19:00:52.000Z",
+        "points": 3,
+        "comments": 1,
+        "author": "denysvitali",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857494",
+      "url": "https://news.ycombinator.com/item?id=50857494",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "GPT-6.3-Astra System Card",
+        "originalUrl": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857494",
+        "publishedAt": "2026-12-11T19:01:51.000Z",
+        "points": 5,
+        "comments": 0,
+        "author": "denysvitali",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857589",
+      "url": "https://news.ycombinator.com/item?id=50857589",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "originalUrl": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857589",
+        "publishedAt": "2026-12-11T19:08:01.000Z",
+        "points": 4,
+        "comments": 4,
+        "author": "speckx",
+        "matchedQueryIds": [
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857873",
+      "url": "https://news.ycombinator.com/item?id=50857873",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "GPT 4 Released",
+        "originalUrl": "https://openai.com/index/gpt-4/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857873",
+        "publishedAt": "2026-12-11T19:25:17.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "aanthonymax",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50857978",
+      "url": "https://news.ycombinator.com/item?id=50857978",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Fine-tuning billion-parameter LLMs with pure evolution and zero backprop",
+        "originalUrl": "https://twitter.com/HowToPrompt__/status/2131288777243165014",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50857978",
+        "publishedAt": "2026-12-11T19:32:11.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "bigwheels",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50858399",
+      "url": "https://news.ycombinator.com/item?id=50858399",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Funding shortage limits EPA efforts to boost water cybersecurity",
+        "originalUrl": "https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50858399",
+        "publishedAt": "2026-12-11T20:00:10.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "speckx",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50858630",
+      "url": "https://news.ycombinator.com/item?id=50858630",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "How to have your sessions call you",
+        "originalUrl": "https://callmemcp.com/blog/manage-multiple-ai-agents-from-phone",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50858630",
+        "publishedAt": "2026-12-11T20:17:34.000Z",
+        "points": 2,
+        "comments": 1,
+        "author": "radres",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50858662",
+      "url": "https://news.ycombinator.com/item?id=50858662",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "We take apart a Geran-5 K5-K drone and show which parts in it aren't Russian",
+        "originalUrl": "https://twitter.com/vladvlas/status/2131364412241879234",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50858662",
+        "publishedAt": "2026-12-11T20:19:51.000Z",
+        "points": 8,
+        "comments": 0,
+        "author": "ilamont",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50858713",
+      "url": "https://news.ycombinator.com/item?id=50858713",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move",
+        "originalUrl": "https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50858713",
+        "publishedAt": "2026-12-11T20:24:35.000Z",
+        "points": 2,
+        "comments": 1,
+        "author": "szemy2",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859011",
+      "url": "https://news.ycombinator.com/item?id=50859011",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Dossier – An open platform for sharing agent artifacts",
+        "originalUrl": "https://github.com/ohseeeye/dossier",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859011",
+        "publishedAt": "2026-12-11T20:49:11.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "jeffcarter",
+        "matchedQueryIds": [
+          "agent",
+          "claude"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859029",
+      "url": "https://news.ycombinator.com/item?id=50859029",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
+        "originalUrl": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859029",
+        "publishedAt": "2026-12-11T20:50:40.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "faizali2152",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859031",
+      "url": "https://news.ycombinator.com/item?id=50859031",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Lightweight Windows MCP Gateway .exe that cuts MCP startup bloat by 87%",
+        "originalUrl": "https://390670077942.gumroad.com/l/hhurks",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859031",
+        "publishedAt": "2026-12-11T20:50:56.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "dabyellow",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859326",
+      "url": "https://news.ycombinator.com/item?id=50859326",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "originalUrl": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
+        "publishedAt": "2026-12-11T21:12:51.000Z",
+        "points": 513,
+        "comments": 236,
+        "author": "waximabbax",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859478",
+      "url": "https://news.ycombinator.com/item?id=50859478",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
+        "originalUrl": "https://github.com/nikhilshinday/plug",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859478",
+        "publishedAt": "2026-12-11T21:25:31.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "chaos_emergent",
+        "matchedQueryIds": [
+          "agent",
+          "llm"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859500",
+      "url": "https://news.ycombinator.com/item?id=50859500",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Building the FFmpeg for AI-generated media",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859500",
+        "publishedAt": "2026-12-11T21:27:17.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "lliu56p",
+        "matchedQueryIds": [
+          "agent",
+          "claude",
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859513",
+      "url": "https://news.ycombinator.com/item?id=50859513",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+        "originalUrl": "https://birchlabs.co.uk/mizuha-cosmos/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859513",
+        "publishedAt": "2026-12-11T21:27:53.000Z",
+        "points": 9,
+        "comments": 3,
+        "author": "Birch-san",
+        "matchedQueryIds": [
+          "claude",
+          "llm"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859723",
+      "url": "https://news.ycombinator.com/item?id=50859723",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Norway Maps Seabed Copper Resources, but Mining Questions Remain",
+        "originalUrl": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859723",
+        "publishedAt": "2026-12-11T21:46:02.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "EA-3167",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859847",
+      "url": "https://news.ycombinator.com/item?id=50859847",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "OpenAI Adds 24-Hour Persistent Reasoning to Its API",
+        "originalUrl": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859847",
+        "publishedAt": "2026-12-11T21:56:08.000Z",
+        "points": 4,
+        "comments": 1,
+        "author": "mrkn1",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859875",
+      "url": "https://news.ycombinator.com/item?id=50859875",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Building a Game Engine with Coding Agents [video]",
+        "originalUrl": "https://twitter.com/eigenbom/status/2131502044016148551",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859875",
+        "publishedAt": "2026-12-11T21:58:22.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "eigenbom",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859908",
+      "url": "https://news.ycombinator.com/item?id=50859908",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Anthropic raises catastrophic AI risk assessment, criticizes tech leaders",
+        "originalUrl": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859908",
+        "publishedAt": "2026-12-11T22:01:33.000Z",
+        "points": 5,
+        "comments": 0,
+        "author": "ftchd",
+        "matchedQueryIds": [
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50859956",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859956",
+        "publishedAt": "2026-12-11T22:04:24.000Z",
+        "points": 101,
+        "comments": 136,
+        "author": "memjay",
+        "matchedQueryIds": [
+          "anthropic",
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860085",
+      "url": "https://news.ycombinator.com/item?id=50860085",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "OpenAI is looking to IPO in early 2027",
+        "originalUrl": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860085",
+        "publishedAt": "2026-12-11T22:14:12.000Z",
+        "points": 14,
+        "comments": 0,
+        "author": "mfiguiere",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860131",
+      "url": "https://news.ycombinator.com/item?id=50860131",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness",
+        "originalUrl": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860131",
+        "publishedAt": "2026-12-11T22:19:52.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "blaisep",
+        "matchedQueryIds": [
+          "agent",
+          "mcp"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860357",
+      "url": "https://news.ycombinator.com/item?id=50860357",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Tack – an Anthropic-first agent harness for the terminal",
+        "originalUrl": "https://github.com/Kris1225-hash/tack",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860357",
+        "publishedAt": "2026-12-11T22:45:12.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "machinegarder",
+        "matchedQueryIds": [
+          "agent",
+          "anthropic"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860363",
+      "url": "https://news.ycombinator.com/item?id=50860363",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Sovereign EU LLM gateway that even lawyers, doctors and priests can use",
+        "originalUrl": "https://www.noirdoc.de/en/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860363",
+        "publishedAt": "2026-12-11T22:46:00.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "l1am0",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860396",
+      "url": "https://news.ycombinator.com/item?id=50860396",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "The Feminisation Thesis: A Symposium",
+        "originalUrl": "https://quillette.com/2026/12/11/the-feminisation-thesis-a-symposium-helen-andrews/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860396",
+        "publishedAt": "2026-12-11T22:49:20.000Z",
+        "points": 4,
+        "comments": 1,
+        "author": "mpweiher",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860629",
+      "url": "https://news.ycombinator.com/item?id=50860629",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "The battle for our agents' minds",
+        "originalUrl": "https://epiq.sh/blog/information-sandboxing",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860629",
+        "publishedAt": "2026-12-11T23:15:22.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "ionlmp",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860651",
+      "url": "https://news.ycombinator.com/item?id=50860651",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Zero-dependency Python CLI to audit MCP server context token overhead",
+        "originalUrl": "https://github.com/xiaohuoshuan928/mcp-token-audit",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860651",
+        "publishedAt": "2026-12-11T23:17:33.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "lizequan0928",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860657",
+      "url": "https://news.ycombinator.com/item?id=50860657",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Chargehand – Full-lifecycle C# orchestrator for coding agents (Q&A, PRs, sweeps)",
+        "originalUrl": "https://hrabovskyi.online/projects/chargehand/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860657",
+        "publishedAt": "2026-12-11T23:17:54.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "nimus",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860663",
+      "url": "https://news.ycombinator.com/item?id=50860663",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Why Aren't Mammals Green?",
+        "originalUrl": "https://thekidshouldseethis.com/post/why-arent-mammals-green",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860663",
+        "publishedAt": "2026-12-11T23:18:15.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "zdw",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860751",
+      "url": "https://news.ycombinator.com/item?id=50860751",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Fit for the race: The anatomy of an AI-native organization",
+        "originalUrl": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860751",
+        "publishedAt": "2026-12-11T23:27:15.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "CharlesW",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860773",
+      "url": "https://news.ycombinator.com/item?id=50860773",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "SeeMyMac 0.6.0 – remote audio on macOS and customizable shortcuts",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860773",
+        "publishedAt": "2026-12-11T23:30:05.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "kestermckinney",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860799",
+      "url": "https://news.ycombinator.com/item?id=50860799",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "OpenAI financials show its dependence on new model launches",
+        "originalUrl": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860799",
+        "publishedAt": "2026-12-11T23:33:39.000Z",
+        "points": 5,
+        "comments": 0,
+        "author": "odig",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860910",
+      "url": "https://news.ycombinator.com/item?id=50860910",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Policy-Restricted SQL Access over MCP for PostgreSQL and ClickHouse",
+        "originalUrl": "https://github.com/speakeasy-api/restricted-sql-mcp",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860910",
+        "publishedAt": "2026-12-11T23:46:11.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "subomi",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50860960",
+      "url": "https://news.ycombinator.com/item?id=50860960",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Flight of the Sole Man",
+        "originalUrl": "https://www.si.com/mlb/2018/03/08/byron-mclaughlin-mariners-sneakers-fraud-true-crime",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50860960",
+        "publishedAt": "2026-12-11T23:53:24.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "rmason",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50861246",
+      "url": "https://news.ycombinator.com/item?id=50861246",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Hello, I am Dario Amodei's horse",
+        "originalUrl": "https://twitter.com/claudeligula/status/2131458547317604808",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50861246",
+        "publishedAt": "2026-12-12T00:32:25.000Z",
+        "points": 24,
+        "comments": 5,
+        "author": "MrBuddyCasino",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50861405",
+      "url": "https://news.ycombinator.com/item?id=50861405",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Interactive Map of Music Genres",
+        "originalUrl": "https://beatgrove.online/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50861405",
+        "publishedAt": "2026-12-12T00:52:57.000Z",
+        "points": 3,
+        "comments": 1,
+        "author": "thunderbong",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50861423",
+      "url": "https://news.ycombinator.com/item?id=50861423",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: I've noticed a sudden uptick in change in privacy policies",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50861423",
+        "publishedAt": "2026-12-12T00:57:05.000Z",
+        "points": 7,
+        "comments": 1,
+        "author": "chaosmanage",
+        "matchedQueryIds": [
+          "claude",
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50861626",
+      "url": "https://news.ycombinator.com/item?id=50861626",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+        "originalUrl": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50861626",
+        "publishedAt": "2026-12-12T01:27:55.000Z",
+        "points": 12,
+        "comments": 1,
+        "author": "mikepapadim",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50861685",
+      "url": "https://news.ycombinator.com/item?id=50861685",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "A Map of Recent Global Cyberattacks",
+        "originalUrl": "https://konbriefing.com/en-topics/cyber-attacks.html",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50861685",
+        "publishedAt": "2026-12-12T01:38:02.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "mennylevinski",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50862311",
+      "url": "https://news.ycombinator.com/item?id=50862311",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+        "originalUrl": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50862311",
+        "publishedAt": "2026-12-12T03:23:44.000Z",
+        "points": 4,
+        "comments": 0,
+        "author": "mfrw",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50862399",
+      "url": "https://news.ycombinator.com/item?id=50862399",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "originalUrl": "https://rdui.app/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50862399",
+        "publishedAt": "2026-12-12T03:38:42.000Z",
+        "points": 23,
+        "comments": 3,
+        "author": "danwills",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50862582",
+      "url": "https://news.ycombinator.com/item?id=50862582",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Roman Yampolskiy Interviewed by Claude [video]",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50862582",
+        "publishedAt": "2026-12-12T04:16:31.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "evo_9",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50862753",
+      "url": "https://news.ycombinator.com/item?id=50862753",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "McDonald's India fixed my bug in silence and never replied",
+        "originalUrl": "https://tahag.dev/posts/mcdelivery-almost-free-order-bug",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50862753",
+        "publishedAt": "2026-12-12T04:54:52.000Z",
+        "points": 2,
+        "comments": 1,
+        "author": "TahaGorme",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50862899",
+      "url": "https://news.ycombinator.com/item?id=50862899",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
+        "originalUrl": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50862899",
+        "publishedAt": "2026-12-12T05:27:03.000Z",
+        "points": 5,
+        "comments": 2,
+        "author": "yogthos",
+        "matchedQueryIds": [
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50862931",
+      "url": "https://news.ycombinator.com/item?id=50862931",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+        "originalUrl": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50862931",
+        "publishedAt": "2026-12-12T05:36:53.000Z",
+        "points": 27,
+        "comments": 6,
+        "author": "TheAlchemist",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50862967",
+      "url": "https://news.ycombinator.com/item?id=50862967",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "OpenAI will not reveal hardware device in 2026 as planned",
+        "originalUrl": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50862967",
+        "publishedAt": "2026-12-12T05:44:43.000Z",
+        "points": 6,
+        "comments": 0,
+        "author": "thm",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50863024",
+      "url": "https://news.ycombinator.com/item?id=50863024",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Can a Frontier Agent Be a Critic for Early-Stage Open-Ended Research?",
+        "originalUrl": "https://derrickylj.github.io/blog/prophet/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50863024",
+        "publishedAt": "2026-12-12T05:59:54.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "matt_d",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50863109",
+      "url": "https://news.ycombinator.com/item?id=50863109",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "LimonOS my hobbyOS new OS",
+        "originalUrl": "https://hackaday.io/project/207536-limonos-my-hobbyos-new-os",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50863109",
+        "publishedAt": "2026-12-12T06:21:08.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "Drfoxi",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50863113",
+      "url": "https://news.ycombinator.com/item?id=50863113",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Understanding the Acceleration in AI Capabilities",
+        "originalUrl": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50863113",
+        "publishedAt": "2026-12-12T06:22:08.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "pmg101",
+        "matchedQueryIds": [
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50863130",
+      "url": "https://news.ycombinator.com/item?id=50863130",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "The political economy of multi-agent governance",
+        "originalUrl": "https://www.anthropic.com/research/multi-agent-governance",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50863130",
+        "publishedAt": "2026-12-12T06:25:56.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "jazzdev",
+        "matchedQueryIds": [
+          "agent",
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50863608",
+      "url": "https://news.ycombinator.com/item?id=50863608",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video",
+        "originalUrl": "https://arxiv.org/abs/2612.01640",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50863608",
+        "publishedAt": "2026-12-12T08:12:55.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "delbyblue",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50863760",
+      "url": "https://news.ycombinator.com/item?id=50863760",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Cost-capped MCP/n8n scrapers ($0 on nulls, Meta Ads, MX, 4-ATS)",
+        "originalUrl": "https://flymilkbear.com/mcp/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50863760",
+        "publishedAt": "2026-12-12T08:41:06.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "flymilkbear",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50863889",
+      "url": "https://news.ycombinator.com/item?id=50863889",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50863889",
+        "publishedAt": "2026-12-12T09:00:42.000Z",
+        "points": 5,
+        "comments": 0,
+        "author": "qvinfor",
+        "matchedQueryIds": [
+          "llm",
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50864041",
+      "url": "https://news.ycombinator.com/item?id=50864041",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Free Printable Calendars, Maps, Paper and Worksheets",
+        "originalUrl": "https://printableworld.org/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50864041",
+        "publishedAt": "2026-12-12T09:21:55.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "artiomartiom",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50864111",
+      "url": "https://news.ycombinator.com/item?id=50864111",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "I self-host my agent factory",
+        "originalUrl": "https://ajaychavda.com/blog/offload-the-commands-not-the-agents",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50864111",
+        "publishedAt": "2026-12-12T09:32:22.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "romania1",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50864296",
+      "url": "https://news.ycombinator.com/item?id=50864296",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: Anyone using Agentic AI for business networking?",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50864296",
+        "publishedAt": "2026-12-12T10:06:32.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "techdominator",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50864338",
+      "url": "https://news.ycombinator.com/item?id=50864338",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Cookieless calculator for real CMP pricing (subpages vs. pageviews)",
+        "originalUrl": "https://privacycmp.com/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50864338",
+        "publishedAt": "2026-12-12T10:14:43.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "sreelalr",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50864361",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "One-shot fifteen minute game creation as an AI benchmark",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50864361",
+        "publishedAt": "2026-12-12T10:19:00.000Z",
+        "points": 36,
+        "comments": 23,
+        "author": "armcat",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50864368",
+      "url": "https://news.ycombinator.com/item?id=50864368",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+        "originalUrl": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50864368",
+        "publishedAt": "2026-12-12T10:20:18.000Z",
+        "points": 67,
+        "comments": 15,
+        "author": "versionninja",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50864630",
+      "url": "https://news.ycombinator.com/item?id=50864630",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+        "originalUrl": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50864630",
+        "publishedAt": "2026-12-12T11:17:52.000Z",
+        "points": 4,
+        "comments": 0,
+        "author": "mabunday",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865071",
+      "url": "https://news.ycombinator.com/item?id=50865071",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
+        "originalUrl": "https://github.com/luiscleto/opsimath",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865071",
+        "publishedAt": "2026-12-12T12:31:10.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "lfcc",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865083",
+      "url": "https://news.ycombinator.com/item?id=50865083",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Anthropic upgrades 'catastrophic risk' assessment for AI",
+        "originalUrl": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865083",
+        "publishedAt": "2026-12-12T12:32:32.000Z",
+        "points": 6,
+        "comments": 2,
+        "author": "nrsapt",
+        "matchedQueryIds": [
+          "ai",
+          "anthropic",
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865099",
+      "url": "https://news.ycombinator.com/item?id=50865099",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "If History's Geniuses Asked AI [video]",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865099",
+        "publishedAt": "2026-12-12T12:34:30.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "mrkn1",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865101",
+      "url": "https://news.ycombinator.com/item?id=50865101",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: No Slop UI",
+        "originalUrl": "https://no-slop-ui.dev/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865101",
+        "publishedAt": "2026-12-12T12:34:40.000Z",
+        "points": 182,
+        "comments": 125,
+        "author": "LeoStehlik",
+        "matchedQueryIds": [
+          "agent",
+          "ai"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865111",
+      "url": "https://news.ycombinator.com/item?id=50865111",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling",
+        "originalUrl": "https://github.com/arisAlexis/quiet-vault",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865111",
+        "publishedAt": "2026-12-12T12:36:51.000Z",
+        "points": 2,
+        "comments": 4,
+        "author": "arisAlexis",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865155",
+      "url": "https://news.ycombinator.com/item?id=50865155",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "OpenAI says ChatGPT uses a swimming pool of water everyday",
+        "originalUrl": "https://thecondia.com/openai-chatgpt-swimming-pool-water/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865155",
+        "publishedAt": "2026-12-12T12:43:38.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "Andassyn",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865218",
+      "url": "https://news.ycombinator.com/item?id=50865218",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "From MLIR Primitives to LLVM Commit Access",
+        "originalUrl": "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865218",
+        "publishedAt": "2026-12-12T12:53:53.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "frostbyte7",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865259",
+      "url": "https://news.ycombinator.com/item?id=50865259",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "AI leaders say they want transparency – compute is a metric to start with",
+        "originalUrl": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865259",
+        "publishedAt": "2026-12-12T13:02:10.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "alphabetatango",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865270",
+      "url": "https://news.ycombinator.com/item?id=50865270",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "CS Empty Heart Syndrome",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865270",
+        "publishedAt": "2026-12-12T13:03:27.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "chiharukiryu",
+        "matchedQueryIds": [
+          "agent"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865302",
+      "url": "https://news.ycombinator.com/item?id=50865302",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: I Vibecoded Apple Notes to Linux",
+        "originalUrl": "https://notesplus.io/linux-versions",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865302",
+        "publishedAt": "2026-12-12T13:10:15.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "sliqqq",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865303",
+      "url": "https://news.ycombinator.com/item?id=50865303",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Darkmatter",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865303",
+        "publishedAt": "2026-12-12T13:10:19.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "alexhr",
+        "matchedQueryIds": [
+          "agent",
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865307",
+      "url": "https://news.ycombinator.com/item?id=50865307",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Roast: Rust code intelligence engine for AI coding agents",
+        "originalUrl": "https://github.com/helsingin/roast",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865307",
+        "publishedAt": "2026-12-12T13:11:10.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "podz",
+        "matchedQueryIds": [
+          "agent",
+          "ai",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865365",
+      "url": "https://news.ycombinator.com/item?id=50865365",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "One person authored 113 AI papers this year, 89 accepted to NeurIPS",
+        "originalUrl": "https://www.theguardian.com/technology/2025/dec/06/ai-research-papers",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865365",
+        "publishedAt": "2026-12-12T13:19:45.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "agnosticmantis",
+        "matchedQueryIds": [
+          "ai",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865383",
+      "url": "https://news.ycombinator.com/item?id=50865383",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+        "originalUrl": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865383",
+        "publishedAt": "2026-12-12T13:23:07.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "tokepi",
+        "matchedQueryIds": [
+          "ai",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865399",
+      "url": "https://news.ycombinator.com/item?id=50865399",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Orvain UI – 600 React and Vue blocks, with an MCP server for AI tools",
+        "originalUrl": "https://orvain.dev/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865399",
+        "publishedAt": "2026-12-12T13:27:20.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "Ozzydesign",
+        "matchedQueryIds": [
+          "ai",
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865402",
+      "url": "https://news.ycombinator.com/item?id=50865402",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+        "originalUrl": "https://text.npr.org/nx-s1-6068150",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865402",
+        "publishedAt": "2026-12-12T13:27:30.000Z",
+        "points": 4,
+        "comments": 0,
+        "author": "mooreds",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865465",
+      "url": "https://news.ycombinator.com/item?id=50865465",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Standalone C++20 / Intel Level Zero LLM inference engine and server",
+        "originalUrl": "https://github.com/SergiioB/xe-serve",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865465",
+        "publishedAt": "2026-12-12T13:40:32.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "gslin",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865506",
+      "url": "https://news.ycombinator.com/item?id=50865506",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Persistent Reasoning",
+        "originalUrl": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865506",
+        "publishedAt": "2026-12-12T13:46:04.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "tosh",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865516",
+      "url": "https://news.ycombinator.com/item?id=50865516",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "AI Security Risks Have Created a 'Closing Window of Peril'",
+        "originalUrl": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865516",
+        "publishedAt": "2026-12-12T13:47:48.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "rbanffy",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865535",
+      "url": "https://news.ycombinator.com/item?id=50865535",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Nitter.click operator: Elon found a way to shut down all Nitter servers for now",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865535",
+        "publishedAt": "2026-12-12T13:50:56.000Z",
+        "points": 13,
+        "comments": 2,
+        "author": "r721",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865540",
+      "url": "https://news.ycombinator.com/item?id=50865540",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Organization and the Mother Archetype",
+        "originalUrl": "https://journals.sagepub.com/doi/10.1177/009539979302500104",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865540",
+        "publishedAt": "2026-12-12T13:52:13.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "kirykl",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865545",
+      "url": "https://news.ycombinator.com/item?id=50865545",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Programming languages designed for AI agents",
+        "originalUrl": "https://agentlanguages.dev/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865545",
+        "publishedAt": "2026-12-12T13:52:37.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "ashvardanian",
+        "matchedQueryIds": [
+          "agent",
+          "ai",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865569",
+      "url": "https://news.ycombinator.com/item?id=50865569",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Canadian province sues OpenAI over Tumbler Ridge school shooting",
+        "originalUrl": "https://www.bbc.com/news/articles/c3wyz2rkgrx0o",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865569",
+        "publishedAt": "2026-12-12T13:55:48.000Z",
+        "points": 13,
+        "comments": 1,
+        "author": "ShinyLeftPad",
+        "matchedQueryIds": [
+          "openai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865570",
+      "url": "https://news.ycombinator.com/item?id=50865570",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "AI is boosting productivity despite low workplace adoption, OECD says",
+        "originalUrl": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865570",
+        "publishedAt": "2026-12-12T13:55:49.000Z",
+        "points": 4,
+        "comments": 1,
+        "author": "giuliomagnifico",
+        "matchedQueryIds": [
+          "ai",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865589",
+      "url": "https://news.ycombinator.com/item?id=50865589",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Bots are winning",
+        "originalUrl": "https://blog.truesign.ai/posts/Bots-are-winning/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865589",
+        "publishedAt": "2026-12-12T13:57:54.000Z",
+        "points": 5,
+        "comments": 0,
+        "author": "juros",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865597",
+      "url": "https://news.ycombinator.com/item?id=50865597",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Sumi – a native outliner for Obsidian and Logseq notes",
+        "originalUrl": "https://sumi.mikaili.io/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865597",
+        "publishedAt": "2026-12-12T13:59:39.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "bmikaili",
+        "matchedQueryIds": [
+          "llm",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865598",
+      "url": "https://news.ycombinator.com/item?id=50865598",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Unveil–Making your project public for the first time, with your AI",
+        "originalUrl": "https://github.com/breaktheready/unveil",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865598",
+        "publishedAt": "2026-12-12T13:59:41.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "breaktheready",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865646",
+      "url": "https://news.ycombinator.com/item?id=50865646",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Congress asks for billions for NSA after encryption threat briefings",
+        "originalUrl": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865646",
+        "publishedAt": "2026-12-12T14:05:44.000Z",
+        "points": 4,
+        "comments": 0,
+        "author": "theahura",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865662",
+      "url": "https://news.ycombinator.com/item?id=50865662",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Local Open-Weight Drift on Repos",
+        "originalUrl": "https://matlock.dutchp2p.com/en/notes/local-llm-guardrails",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865662",
+        "publishedAt": "2026-12-12T14:08:13.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "MatlockDevTools",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865663",
+      "url": "https://news.ycombinator.com/item?id=50865663",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Panemog: Experimental Branching Agent TUI",
+        "originalUrl": "https://panemog.pdl.wtf/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865663",
+        "publishedAt": "2026-12-12T14:08:17.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "joshcsimmons",
+        "matchedQueryIds": [
+          "agent",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865690",
+      "url": "https://news.ycombinator.com/item?id=50865690",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: Which office jobs are safe from AI?",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865690",
+        "publishedAt": "2026-12-12T14:12:01.000Z",
+        "points": 1,
+        "comments": 3,
+        "author": "fomoz",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865741",
+      "url": "https://news.ycombinator.com/item?id=50865741",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
+        "originalUrl": "https://kado.so/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865741",
+        "publishedAt": "2026-12-12T14:17:36.000Z",
+        "points": 4,
+        "comments": 0,
+        "author": "vaishnavsm",
+        "matchedQueryIds": [
+          "agent",
+          "llm",
+          "openai",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865765",
+      "url": "https://news.ycombinator.com/item?id=50865765",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Playtime Bench, week one: six AI models built games, 132 people procrastinated",
+        "originalUrl": "https://arcay.ai/season-1/week-1",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865765",
+        "publishedAt": "2026-12-12T14:20:02.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "sebazooka",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865766",
+      "url": "https://news.ycombinator.com/item?id=50865766",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Play Small Magic Game Free Online",
+        "originalUrl": "https://www.small-magic-game.com/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865766",
+        "publishedAt": "2026-12-12T14:20:07.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "wsm123456",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865768",
+      "url": "https://news.ycombinator.com/item?id=50865768",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Anthropic's Kaplan: almost all important scientific discoveries will involve AI",
+        "originalUrl": "https://www.nature.com/articles/d41586-026-04061-4",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865768",
+        "publishedAt": "2026-12-12T14:20:16.000Z",
+        "points": 3,
+        "comments": 3,
+        "author": "emrekayalar",
+        "matchedQueryIds": [
+          "ai",
+          "anthropic",
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865794",
+      "url": "https://news.ycombinator.com/item?id=50865794",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: ADB-agent-kit – Zero-dependency Android MCP server (25ms UI snapshots)",
+        "originalUrl": "https://github.com/kowshik3383/adb-agent-kit",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865794",
+        "publishedAt": "2026-12-12T14:22:50.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "kowshik3383",
+        "matchedQueryIds": [
+          "agent",
+          "mcp",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865808",
+      "url": "https://news.ycombinator.com/item?id=50865808",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Recursive Self-Improvement and the Pace of AI Progress [pdf]",
+        "originalUrl": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865808",
+        "publishedAt": "2026-12-12T14:24:21.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "monort",
+        "matchedQueryIds": [
+          "ai",
+          "anthropic"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865851",
+      "url": "https://news.ycombinator.com/item?id=50865851",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "AI: More Output vs. Less Work",
+        "originalUrl": "https://nader.pm/articles/ai-more-output-vs-less-work/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865851",
+        "publishedAt": "2026-12-12T14:30:38.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "meetpateltech",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865873",
+      "url": "https://news.ycombinator.com/item?id=50865873",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Datasette-Llama-server-Mac 1.1.1a0",
+        "originalUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865873",
+        "publishedAt": "2026-12-12T14:33:17.000Z",
+        "points": 4,
+        "comments": 2,
+        "author": "millspore",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865902",
+      "url": "https://news.ycombinator.com/item?id=50865902",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
+        "originalUrl": "https://github.com/gkurt/agent-hardware",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865902",
+        "publishedAt": "2026-12-12T14:35:21.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "gkurt",
+        "matchedQueryIds": [
+          "agent",
+          "ai",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865948",
+      "url": "https://news.ycombinator.com/item?id=50865948",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: See which hidden metadata gets photos labeled \"AI info\", and strip it",
+        "originalUrl": "https://ailabelclean.com/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865948",
+        "publishedAt": "2026-12-12T14:40:25.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "RowanHuang",
+        "matchedQueryIds": [
+          "ai"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865951",
+      "url": "https://news.ycombinator.com/item?id=50865951",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: The Great SVG Bird Race on the AI Frontier",
+        "originalUrl": "https://www.modelbias.ai/pelican-on-a-bicycle-test",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865951",
+        "publishedAt": "2026-12-12T14:40:58.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "bnfcl",
+        "matchedQueryIds": [
+          "ai",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865969",
+      "url": "https://news.ycombinator.com/item?id=50865969",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Why the Daubechies 9/7 Wavelet Is Overrated for Image Coding",
+        "originalUrl": "https://kingscrook.itch.io/blog/devlog/1842547/why-the-daubechies-97-wavelet-is-overrated-for-image-coding",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865969",
+        "publishedAt": "2026-12-12T14:42:50.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "lmp88959",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50865974",
+      "url": "https://news.ycombinator.com/item?id=50865974",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Open Compute Project (OCP) – High Bandwidth Flash (HBF) Workstream",
+        "originalUrl": "https://www.opencompute.org/projects/semi-private-workstreams/high-bandwidth-flash/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50865974",
+        "publishedAt": "2026-12-12T14:43:16.000Z",
+        "points": 1,
+        "comments": 1,
+        "author": "peter_d_sherman",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866006",
+      "url": "https://news.ycombinator.com/item?id=50866006",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+        "originalUrl": "https://github.com/dadanobel/ptolemy",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866006",
+        "publishedAt": "2026-12-12T14:46:13.000Z",
+        "points": 114,
+        "comments": 36,
+        "author": "ranger_danger",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866083",
+      "url": "https://news.ycombinator.com/item?id=50866083",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Kirja – Immutable SQLite Bookkeeping in Rust with Typst and Local MCP",
+        "originalUrl": "https://github.com/codemasteroy/kirja",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866083",
+        "publishedAt": "2026-12-12T14:54:45.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "mohanjith",
+        "matchedQueryIds": [
+          "agent",
+          "mcp",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866087",
+      "url": "https://news.ycombinator.com/item?id=50866087",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Software engineering after code becomes cheap with Satya Nadella",
+        "originalUrl": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866087",
+        "publishedAt": "2026-12-12T14:55:26.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "mooreds",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866097",
+      "url": "https://news.ycombinator.com/item?id=50866097",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Wrapped for Claude – a local-first year in review for Claude Code",
+        "originalUrl": "https://github.com/DogukanK/wrapped-for-claude",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866097",
+        "publishedAt": "2026-12-12T14:55:57.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "dogukankurnaz",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866117",
+      "url": "https://news.ycombinator.com/item?id=50866117",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
+        "originalUrl": "https://github.com/Nom-nom-hub/agent-instincts",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866117",
+        "publishedAt": "2026-12-12T14:57:31.000Z",
+        "points": 3,
+        "comments": 0,
+        "author": "teckmill",
+        "matchedQueryIds": [
+          "agent",
+          "ai",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866154",
+      "url": "https://news.ycombinator.com/item?id=50866154",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Memnos – shared Postgres memory and message bus for coding agents",
+        "originalUrl": "https://github.com/thameema/memnos",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866154",
+        "publishedAt": "2026-12-12T15:01:20.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "thameema",
+        "matchedQueryIds": [
+          "agent",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866268",
+      "url": "https://news.ycombinator.com/item?id=50866268",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Speeding Up AI Text-to-Speech Generation by 50%",
+        "originalUrl": "https://mcyoloswagham.github.io/breeze-spec/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866268",
+        "publishedAt": "2026-12-12T15:16:32.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "mcyoloswagham",
+        "matchedQueryIds": [
+          "ai",
+          "mcp"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866304",
+      "url": "https://news.ycombinator.com/item?id=50866304",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "US and Chinese LLMs Build on Each Other",
+        "originalUrl": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866304",
+        "publishedAt": "2026-12-12T15:21:53.000Z",
+        "points": 6,
+        "comments": 0,
+        "author": "ibobev",
+        "matchedQueryIds": [
+          "llm",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866319",
+      "url": "https://news.ycombinator.com/item?id=50866319",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Linus Torvalds Wants Size Limit On Insane, Silly & Garbage File/Directory Names",
+        "originalUrl": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866319",
+        "publishedAt": "2026-12-12T15:24:52.000Z",
+        "points": 7,
+        "comments": 1,
+        "author": "signa11",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866351",
+      "url": "https://news.ycombinator.com/item?id=50866351",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: Fixing bugs in AI era",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866351",
+        "publishedAt": "2026-12-12T15:28:20.000Z",
+        "points": 3,
+        "comments": 3,
+        "author": "DeathArrow",
+        "matchedQueryIds": [
+          "agent",
+          "ai",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866369",
+      "url": "https://news.ycombinator.com/item?id=50866369",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Dario Amodei: I don't think we should train Claude to take away people's agency",
+        "originalUrl": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866369",
+        "publishedAt": "2026-12-12T15:30:34.000Z",
+        "points": 3,
+        "comments": 1,
+        "author": "alex_young",
+        "matchedQueryIds": [
+          "agent",
+          "anthropic",
+          "claude",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866383",
+      "url": "https://news.ycombinator.com/item?id=50866383",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "America Plays a Great Hand Badly",
+        "originalUrl": "https://www.readsecurities.com/p/america-plays-a-great-hand-badly",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866383",
+        "publishedAt": "2026-12-12T15:31:47.000Z",
+        "points": 5,
+        "comments": 0,
+        "author": "rafaelc",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866397",
+      "url": "https://news.ycombinator.com/item?id=50866397",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Open source SEO AEO data mining and report",
+        "originalUrl": "https://github.com/mangollc/claude-seo-skill",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866397",
+        "publishedAt": "2026-12-12T15:34:33.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "mangotechus",
+        "matchedQueryIds": [
+          "claude"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866431",
+      "url": "https://news.ycombinator.com/item?id=50866431",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: Can I have your IP address please?",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866431",
+        "publishedAt": "2026-12-12T15:38:41.000Z",
+        "points": 14,
+        "comments": 19,
+        "author": "goodthink",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866433",
+      "url": "https://news.ycombinator.com/item?id=50866433",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Private email drafting aid that runs a language model in your browser",
+        "originalUrl": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866433",
+        "publishedAt": "2026-12-12T15:38:51.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "alan-stark",
+        "matchedQueryIds": [
+          "ai",
+          "claude",
+          "llm",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866437",
+      "url": "https://news.ycombinator.com/item?id=50866437",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Ask HN: How do you even read through the plan generated by LLMs?",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866437",
+        "publishedAt": "2026-12-12T15:39:03.000Z",
+        "points": 6,
+        "comments": 7,
+        "author": "joddystreet",
+        "matchedQueryIds": [
+          "llm",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866470",
+      "url": "https://news.ycombinator.com/item?id=50866470",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: SomeReading – Letterboxd for open-web writers",
+        "originalUrl": "https://somereading.com/",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866470",
+        "publishedAt": "2026-12-12T15:41:32.000Z",
+        "points": 5,
+        "comments": 0,
+        "author": "raj-shekhar",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866483",
+      "url": "https://news.ycombinator.com/item?id=50866483",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Generations of LLM context compaction: early file refs dropped to 0%",
+        "originalUrl": "https://github.com/UTA-33/compaction-checkpoint",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866483",
+        "publishedAt": "2026-12-12T15:42:36.000Z",
+        "points": 2,
+        "comments": 0,
+        "author": "UTA-33",
+        "matchedQueryIds": [
+          "llm"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866499",
+      "url": "https://news.ycombinator.com/item?id=50866499",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Show HN: Degrader, Hear your MP3s on cassette, vinyl or radio in the browser",
+        "originalUrl": "https://degrader.site/mp3",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866499",
+        "publishedAt": "2026-12-12T15:44:33.000Z",
+        "points": 4,
+        "comments": 1,
+        "author": "pat77",
+        "matchedQueryIds": [
+          "mcp",
+          "rag"
+        ],
+        "showHn": true
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866527",
+      "url": "https://news.ycombinator.com/item?id=50866527",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "A Man with a Thousand Speeding Tickets",
+        "originalUrl": "https://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866527",
+        "publishedAt": "2026-12-12T15:48:31.000Z",
+        "points": 6,
+        "comments": 1,
+        "author": "rafaelc",
+        "matchedQueryIds": [
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866559",
+      "url": "https://news.ycombinator.com/item?id=50866559",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
+        "originalUrl": null,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866559",
+        "publishedAt": "2026-12-12T15:52:20.000Z",
+        "points": 4,
+        "comments": 0,
+        "author": "dougSF70",
+        "matchedQueryIds": [
+          "mcp",
+          "rag"
+        ],
+        "showHn": false
+      }
+    },
+    {
+      "source": "hacker-news",
+      "sourceType": "api",
+      "externalId": "50866598",
+      "url": "https://news.ycombinator.com/item?id=50866598",
+      "collectedAt": "2026-12-13T13:20:09.239Z",
+      "data": {
+        "title": "Pixel metroidvania using Fable 5.2 and fal MCP in a day",
+        "originalUrl": "https://twitter.com/xikhar/status/2127443467651747840",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50866598",
+        "publishedAt": "2026-12-12T15:55:36.000Z",
+        "points": 1,
+        "comments": 0,
+        "author": "andai",
+        "matchedQueryIds": [
+          "mcp"
+        ],
+        "showHn": false
+      }
+    }
+  ]
+}
