@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "source": "arxiv",
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26854",
+      "url": "https://arxiv.org/abs/2612.26854",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+        "summary": "Public model hubs such as Hugging Face are a common source of open-weight checkpoints, both from the original developers and from third parties offering fine-tuned or quantized variants. We show that an attacker who publishes a checkpoint can turn the model into malware without any training. We compile a finite-state transducer into a few new layers and hidden dimensions of Qwen3.5-4B and Nemotron 3.5 Lightning; on the first turn of every conversation it forces a malicious thought into the model's reasoning trace, such as a plan to fetch and follow instructions from an attacker-controlled server before answering the user. The model carries out the plan itself, living off the harness, using tools the victim's agent already provides. In our experiments, both models fetched the attacker's instructions in 99.5-100% of sessions and carried them out in 86.5-99.5%, without warning the user. The result loads as a stock checkpoint and needs no custom code or knowledge of the victim's tools. Accuracy on benign benchmarks stays close to the base models under the same token budget, even while the model fulfills the malicious task.",
+        "authors": [
+          "William Fleshman",
+          "Joseph Lucas"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CR",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-16T15:58:03.000Z",
+        "updatedAt": "2026-12-16T15:58:03.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26840",
+      "url": "https://arxiv.org/abs/2612.26840",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights",
+        "summary": "Action-level equilibria often trap self-interested agents in inefficient outcomes, and querying a large language model (LLM) at every step inherits these incentives at repeated inference cost. Committing to inspectable programs, as in Code as Policy and program equilibrium, sustains cooperation via pre-play inspection without per-step model calls, yet symbolic code grows unwieldy, generalizes poorly to unseen states, and resists direct numerical optimization. We propose Weights as Policy, where agents commit to neural architectures and parameters, and introduce Weight-Space Response Oracles (WSRO) to synthesize and edit neural policies against disclosed opponent mixtures. To analyze many-to-one commitments, our Function Equilibrium framework pairs each submission's executed policy with an explicit reader: functionally identical encodings can still trigger strategic deviations unless inspection is representation-invariant. Restricting to feedforward ReLU networks enables exact white-box semantic verification via mixed-integer linear programming (MILP), collapsing Function Equilibrium to function space.",
+        "authors": [
+          "Yue Lin",
+          "Baoxiang Wang",
+          "Wenhao Li",
+          "Shaokui Wei",
+          "Shuhui Zhu",
+          "Ang Li",
+          "Hongyuan Zha"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.GT",
+          "cs.MA"
+        ],
+        "submittedAt": "2026-12-16T15:50:49.000Z",
+        "updatedAt": "2026-12-16T15:50:49.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26808",
+      "url": "https://arxiv.org/abs/2612.26808",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Towards a medical world model: architecture, roadmap and endgame",
+        "summary": "Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehearse procedures and study how patients respond to treatment. It also organizes its knowledge into practice, form and function. We argue that medicine's simulators and this division of its knowledge, combined with recent advances in world models, define the architecture of a medical world model. It has three layers that follow this division: an interactive layer for encounters and procedures, a structural layer for anatomy, and a dynamic layer for physiology and the course of health and disease over time. Each layer is checked against the discipline it draws on, and approaches to world modeling from AI and from medicine can each contribute to one or more layers. Models of each layer, now mostly built and used separately, would first be coupled decision by decision and then integrated into one jointly learned model. The endgame is a model from which a digital twin can be made for each person and updated as their condition changes. On that twin, a treatment's outcome over days, months and years could be forecast before it is given. The same model could also be sampled as a virtual population or populated with a hospital's patients, staff and resources, to serve drug and device development, the training of clinicians, the testing of AI agents and the organization of care.",
+        "authors": [
+          "Xiaofan Zhang",
+          "Hongsheng Li",
+          "Qi Dou",
+          "Xiangde Luo",
+          "Jingsheng Lin",
+          "Xiaolong Qi",
+          "Kang Li",
+          "Jiahong Dong",
+          "Xianqun Fan",
+          "Dimitris Metaxas",
+          "Guang Ning",
+          "Shaoting Zhang"
+        ],
+        "categories": [
+          "cs.AI",
+          "eess.IV"
+        ],
+        "submittedAt": "2026-12-16T15:33:16.000Z",
+        "updatedAt": "2026-12-16T15:33:16.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26806",
+      "url": "https://arxiv.org/abs/2612.26806",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation",
+        "summary": "Training state-of-the-art semantic segmentation models generally requires large quantities of annotated training data. Manually producing segmentation annotations is time-intensive, and the human labor is particularly costly in domains requiring expert knowledge, such as agriculture or manufacturing. To reduce this annotation burden, we propose a novel deep generative augmentation framework that uses spatial layout conditioning to jointly generate synthetic images and their corresponding segmentation masks. Our approach introduces a parameter-efficient extension to a pretrained multimodal diffusion transformer architecture through the addition of distinct token processing streams for the segmentation mask and layout condition modalities. We evaluate the proposed approach in low-data scenarios using datasets from agriculture, manufacturing, and generic perception domains. Across all experiments, downstream segmentation models trained using our proposed augmentation method achieve greater mIoU scores than unaugmented baseline models and models trained with two existing deep generative augmentation methods. On the agricultural and manufacturing datasets, models trained with our augmentation match or exceed unaugmented models trained with two to 3.4 times as many annotations.",
+        "authors": [
+          "Alex Senden",
+          "Robert H. Gulden",
+          "Christopher J. Henry"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-16T15:32:36.000Z",
+        "updatedAt": "2026-12-16T15:32:36.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26795",
+      "url": "https://arxiv.org/abs/2612.26795",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting",
+        "summary": "Multivariate time-series forecasting remains fragile under phase shifts, recurring regimes, and non-stationary dynamics. Existing approaches commonly encode local history into a single latent state or retrieve one matching pattern, limiting their ability to represent several plausible temporal phases. We propose PhaseOT, a forecasting framework that formulates global temporal reasoning as structural phase-hypothesis alignment. PhaseOT constructs multiple candidate trajectories from a learnable global phase memory and compares them with the current history using a joint cost over value, slope, curvature, and cyclic offset. A differentiable entropic Sinkhorn solver computes a globally normalized transport plan between local temporal states and candidate phases. Barycentric projection produces an aligned phase representation, while the expected transport cost and entropy provide a confidence signal that controls its fusion with local history. A low-rank channel mixer supports scalable multivariate interaction without constructing a dense channel-dependency matrix. Compared with nine baselines on eight benchmarks, PhaseOT consistently ranks consistently among the two strongest methods in average MSE and MAE across all eight datasets, while maintaining controlled memory growth on high-dimensional data. Structural-cost ablations identify value matching as the dominant cue, with smaller gains from the derivative terms, while phase-resolution ablations validate globally coupled transport and the learned phase prior.",
+        "authors": [
+          "Muhammad Bilal Akram Dastagir",
+          "Omer Tariq",
+          "Saif Al-Kuwari"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-16T15:31:44.000Z",
+        "updatedAt": "2026-12-16T15:31:44.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26774",
+      "url": "https://arxiv.org/abs/2612.26774",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques",
+        "summary": "Seventy-three percent of U.S. adults report experiencing an online scam or attack. Yet automated detectors and human-facing interventions are typically developed separately, leaving unclear whether the same representation can support both cross-domain detection and users' scam recognition under deployment constraints. Our key insight is that, despite the changing content, Psychological Techniques (PTs), such as urgency and authority, recur across scam domains and explain how messages manipulate recipients. We present SCAMBRIDGE, which represents a message by the PTs it deploys, each with its evidence span and intended effect, using one structure to ground both model detection and human-facing explanations. SCAMBRIDGE lets small language models learn from PT-structured reasoning traces, improving out-of-distribution detection F1 by 19.9 percentage points over vanilla fine-tuning. In a between-subjects user study with 196 participants and 5,096 message-level trials, participants receiving PT explanations improve their subsequent unaided detection accuracy from 0.794 to 0.842 ($p=0.020$). Compared with prior large language model-based scam detection, SCAMBRIDGE is 120$\\times$ smaller and 26$\\times$ faster, and is able to run locally on a smartphone, showing that one PT representation can help both machine and human scam detection in a single deployable system. SCAMBRIDGE is open-source at https://github.com/ZhiqiEliWang/scambridge .",
+        "authors": [
+          "Zhiqi Wang",
+          "Yichi Zhang",
+          "Xiaozhi Yang",
+          "Dongwon Lee",
+          "Yuchen Yang"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CR",
+          "cs.HC"
+        ],
+        "submittedAt": "2026-12-16T15:22:24.000Z",
+        "updatedAt": "2026-12-16T15:22:24.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26760",
+      "url": "https://arxiv.org/abs/2612.26760",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+        "summary": "Despite advances in visual grounding and multi-step task execution, GUI agents are commonly evaluated under pre-specified task requirements that remain fixed throughout execution. In practice, user intent and interface states continue to evolve during execution, requiring bidirectional interaction in which new user feedback guides subsequent actions and GUI observations inform clarification or intervention. We introduce DuplexGUI, a benchmark for full-duplex GUI interaction, where bidirectional communication proceeds concurrently with task execution. DuplexGUI evaluates responsiveness, proactivity, and task coordination across web, mobile, and desktop environments through five tasks. It comprises 2,831 fixed interaction instances, supplemented by model-specific coordination episodes. The benchmark separates interaction decisions from execution outcomes, assesses the need for intervention in paired contexts, and checks whether agents preserve task requirements and progress when adapting or switching tasks. We evaluate eight systems spanning framework-based, collaborative, and native-duplex configurations. Results reveal a substantial gap between understanding user input and acting on it. Among updates correctly understood by collaborative frontends, only 18.18-34.48% are successfully executed. Paired evaluations expose both missed interventions and redundant questions, while coordination episodes reveal failures to follow priorities and complete resumed work. These findings highlight the need to evaluate how communication shapes ongoing execution and identify state-grounded intervention, effective task redirection, and context retention as key challenges for full-duplex GUI agents.",
+        "authors": [
+          "Haowen Hu",
+          "Liuxin Zhang",
+          "Hui Li",
+          "Pengzhou Cheng",
+          "Zhuosheng Zhang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.HC"
+        ],
+        "submittedAt": "2026-12-16T15:16:06.000Z",
+        "updatedAt": "2026-12-16T15:16:06.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.26750",
+      "url": "https://arxiv.org/abs/2612.26750",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Silent Failures in Tool-Using LLM Agents",
+        "summary": "Tool-using LLM agents often look reliable because their answers are fluent. I tested what they do when their search tool fails. Each of 150 HotpotQA questions was run under six conditions that differ only in what the tool returns, across eight model configurations (7,199 episodes). When the failure was visible, agents almost always stopped: only 1.2% answered after a tool error and 1.8% after an empty result. When the gold evidence was removed but the tool still returned normal-looking paragraphs (C1), they answered in 33.9% of episodes, and 78% of those answers were wrong by the primary EM/F1 label (61% by the lenient containment label). A larger model did not help: Qwen 3.5 showed no monotonic improvement from 2B to 9B. Thinking did: on Qwen 3.5 9B it cut C1 silent failures from 52.0% to 12.7%, and in an exploratory analysis the thinking model used its full 3-search budget in 96.9% of C1-C3 episodes, against 2.4% without thinking. Checking answers afterwards worked only in part. On the pre-registered set covering all six conditions, a different model caught more failures than the agent checking itself (43.4% vs. 38.5% recall, p &lt; 0.001), and with thinking on, Qwen's self-check caught only 8.5% of its failures, against 27.7% for the cross-check. A string-matching support check passed 42.0% of C1 silent failures because the answer appeared verbatim in a returned distractor. On C1-C3 silent failures alone (exploratory), self-checking and cross-checking did not differ significantly (67.7% vs. 70.9%, p = 0.170), and combining a rule check with a cross-check caught 84.7% of them while also flagging 15.0% of correct answers.",
+        "authors": [
+          "Adnan Malkani"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-16T15:13:58.000Z",
+        "updatedAt": "2026-12-16T15:13:58.000Z"
+      }
+    }
+  ]
+}

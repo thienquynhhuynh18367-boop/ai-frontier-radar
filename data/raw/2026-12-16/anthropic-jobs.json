@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "source": "anthropic-jobs",
+  "items": [
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5509643008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Applied AI Architect",
+        "location": "Tokyo, Japan",
+        "updatedAt": "2026-12-15T23:57:52.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5507447008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Applied AI Architect, Cyber",
+        "location": "Tokyo, Japan",
+        "updatedAt": "2026-12-15T23:57:02.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5507449008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Applied AI Architect, Cyber",
+        "location": "Seoul, South Korea",
+        "updatedAt": "2026-12-15T23:57:23.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5099753008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
+      "collectedAt": "2026-12-17T05:45:56.865Z",
+      "data": {
+        "title": "Manager, Forward Deployed Engineering",
+        "location": "New York City, NY",
+        "updatedAt": "2026-12-15T20:31:14.000Z"
+      }
+    }
+  ]
+}
