@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "source": "arxiv",
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37344",
+      "url": "https://arxiv.org/abs/2612.37344",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Keep the Whole in Mind: Metacognition-guided Visual Evidence Selection for Edge--Cloud Inference",
+        "summary": "Edge--cloud collaborative inference supports resource-constrained devices by selecting informative visual features locally and transmitting them to a powerful cloud model for reasoning. Removing unnecessary features reduces communication overhead and cloud-side computation. However, feature selection can concentrate on a few highly attended objects or regions, retaining redundant details while overlooking complementary evidence required to answer the question. We propose a metacognition-guided visual evidence selection framework. Here, metacognition refers to monitoring and regulating the model's question-driven visual focus using an image-description reference that provides a global view of the image. Specifically, a compact edge model extracts attention under a general image-description prompt as a global visual reference and compares it with question-conditioned attention to determine priorities across attention heads and layers. Guided by these priorities, a hierarchical coverage mechanism tracks the evidence retained for each attention response and progressively selects features that supplement undercovered responses. The transmission budget controls both the number of retained features and the diminishing returns of additional coverage. Our framework requires no additional training and uploads selected original features for cloud inference. Experiments on 15 benchmark subsets with InternVL and Qwen demonstrate improved answer quality over representative pruning baselines, including IF-Prune. At 12.5\\% retention, our method improves the average dataset score over the strongest evaluated baseline by 2.38 and 13.34 percentage points on InternVL and Qwen, respectively. End-to-end measurements further show latency reductions over full-feature upload under constrained c",
+        "authors": [
+          "Wenhao Li",
+          "Jiamei Li",
+          "Ruozhao Yang",
+          "Jiangming Shi",
+          "Anran Li",
+          "Ming Hu"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-22T15:53:17.000Z",
+        "updatedAt": "2026-12-22T15:53:17.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37338",
+      "url": "https://arxiv.org/abs/2612.37338",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+        "summary": "In LOGOS v1, we introduced an autoregressive scientific modeling paradigm based on a unified scientific grammar, achieving cross-domain generation within a shared discrete space and taking a pioneering step toward general-purpose scientific foundation models. Continuing this paradigm, we present LOGOS v1.5, extending purely scientific-language generation into a unified scientific foundation model that deeply integrates scientific and natural languages, while incorporating DNA and RNA modalities upstream to span an interdisciplinary spectrum from genetic information transfer and biomacromolecular interactions to chemical reactions and crystalline materials. Organized around cross-language integration and native single-language modeling, LOGOS v1.5 establishes a unified training strategy through structured coupling and systematic empirical studies, advancing scientific language beyond a static representation carrier into an explicit reasoning medium that connects natural-language intent with precise scientific problem solving. Across three complementary dimensions---scientific language, natural-language scientific, and general language tasks, LOGOS v1.5 achieves comprehensive gains over LOGOS v1 on native scientific benchmarks and substantially outperforms general-purpose large language model (LLM) baselines on natural-language scientific tasks, while reliably preserving its base model's general linguistic and reasoning capabilities. These results demonstrate that deep native scientific modeling, natural-language scientific interaction, and strong general intelligence can coexist within a single autoregressive framework, offering an empirical pathway toward closely integrating scientific foundation models with LLMs and advancing general scientific intelligence.",
+        "authors": [
+          "Yurou Liu",
+          "Mingyang Li",
+          "Kun Fu",
+          "Yunzhi Yao",
+          "Yong He",
+          "Haiyang Bian",
+          "Yiming Dong",
+          "Bing Su",
+          "Ji-Rong Wen",
+          "Jieping Ye",
+          "Zheng Wang"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-22T15:49:19.000Z",
+        "updatedAt": "2026-12-22T15:49:19.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37335",
+      "url": "https://arxiv.org/abs/2612.37335",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design",
+        "summary": "Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems. Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their descendants. Search trees naturally preserve parent--descendant relationships and the outcomes of subsequent exploration, providing preference supervision. We propose an evolutionary-potential-aware iterative preference learning framework for LLM-based AHD that converts this information into search-feedback signals. After each MCTS expansion, newly observed descendants update the Evolutionary Potential Score (EPS) of their ancestors; pairwise order reversals in local rankings then yield search-feedback preference pairs. These pairs encode future search value and complement adjacent on-policy preferences for the immediate quality of newly generated candidates. We use both signals to fine-tune a local LLM through direct preference optimization. The updated LLM subsequently guides MCTS exploration, closing the iterative search--learning loop. With shared operator weights and a quantized 7B model, MCTS-EPPL achieves the best LLM-based AHD result in eight of nine ACO task--scale settings and converges rapidly across all four tasks. Code is available at https://github.com/xu-0502/MCTS-EPPL.",
+        "authors": [
+          "Jiawei Xu",
+          "Zhuo-Yong Huang",
+          "Feng-Feng Wei",
+          "Wei-Neng Chen"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-22T15:48:24.000Z",
+        "updatedAt": "2026-12-22T15:48:24.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37326",
+      "url": "https://arxiv.org/abs/2612.37326",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+        "summary": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multilayer perceptron heads nearly match the reader's mean (0.764), but none of twelve linear or neural classifier checkpoints exceeds 0.75 on knowledge denial. At 90% test recall on three smaller targets, the reader raises fewer off-target alarms than a linear probe trained with the same labels. Scoring five questions together takes 69.7 ms versus 320.9 ms in separate passes. Capture and transfer add 1.2 ms to the 70B target's 59.5 ms forward pass. These results identify when a shared reader helps and what it costs to run several trained checks.",
+        "authors": [
+          "Hongjian Zhou",
+          "Sean Wu",
+          "Jinge Wu",
+          "Jaewon Lee",
+          "Junchi Yu",
+          "Fenglin Liu",
+          "Lei Clifton",
+          "David A. Clifton"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-22T15:42:24.000Z",
+        "updatedAt": "2026-12-22T15:42:24.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37322",
+      "url": "https://arxiv.org/abs/2612.37322",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
+        "summary": "Multi-hop question answering requires retrieving and combining evidence that is distributed across multiple documents. Retrieval-augmented generation (RAG) can ground large language models (LLMs) in external evidence, but standard retrieval primarily ranks passages by semantic or lexical similarity to the original query. This can miss intermediate evidence whose relevance becomes apparent only after earlier retrieval steps. We propose REGLAR (Recursive Label-Driven Retrieval), a retrieval framework that progressively expands the retrieval space using entities extracted from the query and previously retrieved documents. Given a query, REGLAR first extracts query-relevant entities and retrieves documents whose labels match these entities. It then re-extracts entities from the retrieved evidence and uses the expanded entity set to guide subsequent retrieval rounds. We evaluate fixed recursion depths and a convergent variant that continues until no new labels are identified, allowing us to study the effect of recursive expansion on multi-hop evidence discovery. Experiments on 2WikiMultiHopQA, HotpotQA, and MuSiQue using GPT-4.1-mini show that recursive label-driven retrieval improves answer quality over non-recursive label retrieval, with the largest gains occurring from the initial recursive expansion. The convergent variant reaches 72.60% EM and 78.50% F1 on 2WikiMultiHopQA, while deeper fixed-depth expansion produces smaller and non-monotonic changes. Additional evaluation with Qwen3-8B as the reader shows that the gain from recursive expansion is not limited to a single reader model. The code, prompts, and implementation details are publicly available at https://github.com/mehrshaad/REGLAR.",
+        "authors": [
+          "Sara Mazaheri",
+          "Ali Dadashzadeh",
+          "Arash Niroomand Alankesh",
+          "Renata Dividino"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-22T15:40:14.000Z",
+        "updatedAt": "2026-12-22T15:40:14.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37320",
+      "url": "https://arxiv.org/abs/2612.37320",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback",
+        "summary": "Psychological counseling is a complex, evolving interactive process: clients convey their states through words, facial expressions, voice, and pauses, and change emerges over multiple sessions. However, counseling datasets involving human participants remain scarce and predominantly text-only, and the few multimodal ones cover single sessions or cannot be redistributed due to privacy concerns. We present KokoroChat-M$^3$, a multimodal, multi-session Japanese counseling dataset with moment-level client feedback. To enable data sharing, recruited participants role-play clients following expert-revised scenarios, each holding three weekly sessions with the same professional counselor via online video calls. Since clients' moment-to-moment experiences are difficult to perceive from the outside, we obtain valuable first-person records of them, following Interpersonal Process Recall: after each session, clients review the recording and rate their state and reaction to the counselor's preceding utterance at 10 fixed and 10 self-selected time points. KokoroChat-M$^3$ comprises 135 sessions (106 hours) from 45 clients and 16 counselors, with 2,700 rated time points. Experiments on predicting these ratings show that the task is challenging even for state-of-the-art multimodal LLMs, and demonstrate the value of KokoroChat-M$^3$: both fine-tuning on it and drawing on the client's previous sessions improve the predictions.",
+        "authors": [
+          "Zhiyang Qi",
+          "Fujio Toriumi",
+          "Michimasa Inaba"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.MM"
+        ],
+        "submittedAt": "2026-12-22T15:40:00.000Z",
+        "updatedAt": "2026-12-22T15:40:00.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37318",
+      "url": "https://arxiv.org/abs/2612.37318",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
+        "summary": "Agent frameworks increasingly package procedural knowledge as reusable skills that agents select from a library and execute on demand. Yet even a correctly selected skill can be misapplied. A successful retry can reveal when to switch skills or how to apply the same skill more effectively. The final reward alone obscures this distinction. We introduce SPIRE (Skill and Policy Improvement from Recovery Experience), a framework that uses the same recovery experience to revise skills and train the agent's policy. SPIRE records reusable cases, refines skill descriptions after selection errors, and revises instructions to address execution errors. It uses skill labels and verifier feedback to assign credit separately to selection, reflection, and each execution attempt. With Qwen3-4B, SPIRE achieves 95.1% Skill Hit, 92.2% Task Success, and 88.0% Joint Success across four in-distribution task families, along with 35.4% average Task Success on two out-of-distribution benchmarks. In a separate transfer study, the frozen skill and case libraries improve Skill Hit for all seven models tested without further training.",
+        "authors": [
+          "Wenhao Dong",
+          "Huashuo Lei",
+          "Yudi Zhang",
+          "Xiao-Ping Zhang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-22T15:39:06.000Z",
+        "updatedAt": "2026-12-22T15:39:06.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37298",
+      "url": "https://arxiv.org/abs/2612.37298",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Provenance-Verified Training Signals for Executable Table Reasoning",
+        "summary": "Executable program generation provides a verifiable approach to table reasoning, where models produce programs whose executions yield final answers. However, existing answer-only supervision verifies only execution outcomes and treats all answer-correct programs equally, even when they rely on different table evidence. We argue that execution correctness alone does not fully characterize a successfully verified program and introduce execution provenance as an additional source of supervision. Based on this idea, we propose \\textbf{Provenance-Grounded Preference (PGP)}, a provenance-aware supervision framework that traces cell-level accesses during program execution and compares them with reference supporting evidence. PGP combines answer correctness with evidence coverage to distinguish programs that would otherwise receive identical training signals. The resulting signal can be directly incorporated into existing optimization paradigms without changing their underlying objectives. Extensive experiments on multiple executable table reasoning datasets demonstrate consistent improvements in answer accuracy and support the empirical value of execution provenance as supervision beyond answer correctness.",
+        "authors": [
+          "Qi Hao",
+          "Mingyu Lu",
+          "Pengyang"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-22T15:31:57.000Z",
+        "updatedAt": "2026-12-22T15:31:57.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37295",
+      "url": "https://arxiv.org/abs/2612.37295",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+        "summary": "LLM-based agents increasingly act as trustors in hybrid multi-agent systems, delegating tasks to humans and other agents. According to the socio-cognitive model of trust, task delegation should depend on the trustee's competence and willingness, which form its trustworthiness, and on the adequacy of the context, which can affect delegation although it is not a characteristic of the trustee. We present two studies examining whether LLMs rely on these components when evaluating a trustee and when delegating a task, and whether they are also influenced by sociability, a social feature unrelated to the task. In Study~1, five LLMs evaluated the trustworthiness of a human trustee in written scenarios describing its competence, its willingness and the adequacy of the context, some of which included irrelevant evidence. The models also reported the evidence they relied on, the dimension to which they assigned each piece (competence, willingness or context adequacy) and its weight in the evaluation. In Study~2, they chose which of two trustees, differing in competence, willingness and sociability, should carry out a task. Study~1 showed that competence, willingness and context increased trustworthiness, with interdependent effects, even with irrelevant evidence. The models selected and classified the relevant evidence almost without error, and the balance of its weights was associated with the judgment. Study~2 showed that, in delegation, competence prevailed over willingness, whereas sociability affected the choice only between otherwise equivalent trustees. These results are a further step towards predictable and auditable task delegation in LLM-based agents.",
+        "authors": [
+          "Filippo Cantucci",
+          "Rino Falcone"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-22T15:31:12.000Z",
+        "updatedAt": "2026-12-22T15:31:12.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37273",
+      "url": "https://arxiv.org/abs/2612.37273",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking",
+        "summary": "In embodied visual tracking (EVT), robots reason over scenes, target history, and actions to follow a language-specified person amid occlusions and distractors. Textual chain-of-thought (CoT) supports such reasoning at a decoding cost; compact localization or target-selection outputs lack intermediate semantic supervision. We present LatentTrack, a structured latent CoT framework that represents scene analysis, history summary, tracking progress, and action reasoning with four role-specific latents. Given a target description and RGB observations, LatentTrack sequentially predicts and feeds back latents to generate trajectories without intermediate text. To train the model, we propose a two-stage strategy that learns a latent read/write interface before jointly optimizing role-wise semantic alignment and trajectory prediction with CoT supervision. We further introduce LaT-Bench, built from 3DGS reconstructions to evaluate tracking capabilities in real outdoor scenes. With monocular input, LatentTrack achieves SOTA tracking rates (TR) on indoor benchmark EVT-Bench and SOTA success rates (SR) and TR on outdoor benchmark LaT-Bench. Even with a 0.8B backbone, LatentTrack surpasses several 4B--8B baselines in SR and TR on both benchmarks.",
+        "authors": [
+          "Yuan Tang",
+          "Kaiwen Zhang",
+          "Chonglin Sun",
+          "Haibo Yang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.RO"
+        ],
+        "submittedAt": "2026-12-22T15:19:16.000Z",
+        "updatedAt": "2026-12-22T15:19:16.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37237",
+      "url": "https://arxiv.org/abs/2612.37237",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+        "summary": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect hints of emergence. We built a learner from the parts of a simple nervous system with a focus on the hearing and vision architecture of primitive species, simulated as a simple static robot head, born with movements initially uncalibrated and living in a simulated room where three targets walk and talk. After one hour of life or more, it accurately follows whoever is talking by coordinating hearing and vision with a gaze on target of 0.39 whereas a typical controller in similar settings would hold a steady 0.45 and an RL PPO agent scores 0.41. The main gain for a small performance decay in perfect settings can be seen in sense sabotage experiments: if vision is removed suddenly performance does not drop and if audio channels are swapped the performance recovers within two hours in ten lives out of ten, versus PPO that recovers within 12 hours and only half of the time (a classic controller would not recover at all). We also observed that this ability to adapt tracking is present at a scale of 244+ units similar to C. elegans (302), thus making it possible to scale complexity systematically according to generalization capabilities of bigger species as a feature moving forward.",
+        "authors": [
+          "Kristofher Sergio Muñoz Rojas",
+          "Sergio Francisco Aguilera Marinovic",
+          "Enrique Antonio Lorca Ponce"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.NE",
+          "cs.RO"
+        ],
+        "submittedAt": "2026-12-22T15:06:43.000Z",
+        "updatedAt": "2026-12-22T15:06:43.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37228",
+      "url": "https://arxiv.org/abs/2612.37228",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+        "summary": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the causal dynamics that govern how these states evolve -- knowledge that is difficult to acquire implicitly from even massive collections of video data. We present an agentic framework that addresses these challenges by constructing, validating, and simulating an explicit physical world before synthesizing its appearance. Given a text prompt, our agent constructs a structured and executable scene whose geometry, materials, physical roles, and simulation parameters expose the variables governing the requested event. Simulation then turns these coupled choices into observable consequences, including rigid-body contact, deformation, and fluid motion, enabling a vision-language controller to assess the simulated outcome and revise the scene through validated edits and re-execution. This closed loop progressively aligns the constructed world with the intended event. Once a rollout is accepted, verified geometric priors are rendered from the simulated sequence, supplying aligned depth, contour, and material controls for a pretrained video model. This combines simulated dynamics with generative appearance synthesis without additional model training. Experiments across diverse physical scenarios show improved physical fidelity over direct text-to-video generation and ablated variants.",
+        "authors": [
+          "Ziyi Liu",
+          "Bingrui Gong",
+          "Yizao Tang",
+          "Xuxuan He",
+          "Jingrui Xing",
+          "Baoquan Chen",
+          "Xingyu Ni",
+          "Mengyu Chu"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.GR"
+        ],
+        "submittedAt": "2026-12-22T14:58:56.000Z",
+        "updatedAt": "2026-12-22T14:58:56.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37223",
+      "url": "https://arxiv.org/abs/2612.37223",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+        "summary": "Alongside language, drawing is a fundamental means by which humans communicate ideas and reason visually. Despite growing interest in giving AI systems this capability, what it means for a model to draw remains poorly defined. Existing methods focus on individual drawing tasks, leaving open whether AI systems can acquire general-purpose drawing abilities. Building on research in human cognition, we introduce a unified drawing task space organized along two dimensions: the source of visual content and the degree of transformation required. Mapping existing methods onto this space shows that drawing capabilities remain fragmented across specialized systems. We then introduce a benchmark of 8 tasks spanning different regions of the space and evaluate 20 open-weight and closed-source VLMs. Strong models perform well on symbolic tasks such as plotting functions but struggle to place strokes precisely relative to visual input. Reasoning improves coarse spatial decisions but not precise stroke placement. Finally, we construct synthetic training data guided by the task space. Fine-tuning on this data improves stroke placement, with gains transferring to unseen tasks while largely preserving general language performance. Code, data, and models will be released.",
+        "authors": [
+          "Marco Cipriano",
+          "Hannah Gao",
+          "Idan Shenfeld",
+          "Gerard de Melo",
+          "Antonio Torralba",
+          "Yael Vinker"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-22T14:57:16.000Z",
+        "updatedAt": "2026-12-22T14:57:16.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37216",
+      "url": "https://arxiv.org/abs/2612.37216",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking",
+        "summary": "Referring expression comprehension localizes the image region that jointly satisfies a natural-language description. Existing proposal-based visual grounding methods typically feed the complete expression together with all candidate regions into a vision-language model and compress each candidate into a single matching score. When the expression contains multiple interdependent conditions, however, these conditions compete within a single forward decision: the model may base its prediction on only a few salient cues without explicitly verifying the remaining conditions. We term this issue the condition competition bottleneck. We propose a Compositional Evidence-Guided Ranking (CER) framework for MLLM-based referring expression grounding. It builds a compact target-category shortlist, evaluates every candidate against each parsed condition, and aggregates the resulting evidence with a global gradient-boosted tree ranker. Across FineCops and two Cops-Ref splits, our framework with a smaller grounding backbone outperforms Qwen3.6-35B-A3B by 4.34-7.27 points. On Ref-Adv, it achieves higher accuracy than both Qwen3-VL-4B-Thinking and Qwen3-VL-8B-Thinking without relying on lengthy reasoning traces. These results show that structured candidate-level evidence enables more reliable compositional visual grounding than longer implicit reasoning.",
+        "authors": [
+          "Jiaqi Wu",
+          "Jianhua Liu",
+          "Kangqing Shen",
+          "Lixu Wang",
+          "Chengxi Hu",
+          "Liming Wu",
+          "Jing Liu"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ],
+        "submittedAt": "2026-12-22T14:52:46.000Z",
+        "updatedAt": "2026-12-22T14:52:46.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37213",
+      "url": "https://arxiv.org/abs/2612.37213",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+        "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source, including multi-hop reasoning, attribution, and retrieval. Depth, width, and data cannot compensate, because the routing weights are discarded before that layer. We call this structural loss routing non-identifiability. In BERT-Base it suppresses at least 107 routing dimensions, over 84% of the degrees of freedom, before any feed-forward computation. On the Routing Reconstruction Task, standard Transformers reach 31.4% source-identification accuracy and oracle routing statistics reach 94.6%. Route-Aware FFN appends four compact routing statistics to each feed-forward block at under 1.1% extra parameters and recovers over 75% of that oracle gain. At 110M scale it improves language modelling and translation, with multi-hop gains 6 times the single-hop gains. At 7B scale on Llama-2-7B and Mistral-7B, gains on MuSiQue, HotpotQA, and GSM8K exceed a parameter-matched rank-32 QLoRA baseline, while broader reasoning metrics move less, in line with routing sensitivity.",
+        "authors": [
+          "Tinghe Zhang",
+          "Yucheng Xiao",
+          "Alex Lamb"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-22T14:51:21.000Z",
+        "updatedAt": "2026-12-22T14:51:21.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37199",
+      "url": "https://arxiv.org/abs/2612.37199",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
+        "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack. We focus on domain-specific knowledge in Korean, reasoning on difficult problems, long-context understanding, and agentic capabilities. With a context window of up to 256K tokens and access to a range of tools, the model substantially improves on its predecessor in tasks such as document analysis, document generation, and software development. A hybrid mixture of experts (MoE) architecture, adjustable reasoning effort, and serving optimizations help control operating costs while maintaining high performance. We also emphasize safety and reliability for enterprise use. Our goal is to help customers complete tasks that extend beyond question answering, improve productivity, and create new business value. Mi:dm K 3.0 Pro is available via API through KT Token Factory (https://tokenfactory.kt.com/) and OpenRouter (https://openrouter.ai/kt/midm-k-3.0-pro).",
+        "authors": [
+          "AX Future Technology Institute"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-22T14:43:18.000Z",
+        "updatedAt": "2026-12-22T14:43:18.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37194",
+      "url": "https://arxiv.org/abs/2612.37194",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+        "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher distributions from the student's partial context can be inaccurate and propagate errors during on-policy training. To address both issues, we propose hindsight-informed on-policy distillation (HI-OPD), which pairs standard OPD supervision as an imitation term with calibrated turn-level hindsight credit from the teacher based on the complete trajectory and outcome as a progress term and balances them through a dynamic imitation weight. In the early stage of training, the imitation term dominates so the student improves by imitating the teacher; as the student grows stronger and samples effective actions more frequently, the imitation weight reduces imitation and the progress term takes the lead. Building on the more reliable supervision provided by the teacher from complete trajectory information, the dynamic imitation weight of HI-OPD improves the student's basic capability while preserving its own exploration space. Across Qwen3-0.6B, 1.7B, and 4B on ALFWorld, WebShop, and ScienceWorld, HI-OPD outperforms reinforcement learning (RL) and OPD baselines overall and surpasses the 30B teacher across all three benchmarks at 4B. Ablations and analyses further verify its effectiveness.",
+        "authors": [
+          "Yufei Chen",
+          "Yukun Zhao",
+          "Lingyong Yan",
+          "Shuaiqiang Wang",
+          "Dawei Yin",
+          "Pengjie Ren",
+          "Zhumin Chen",
+          "Maarten de Rijke",
+          "Zhaochun Ren"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-22T14:41:12.000Z",
+        "updatedAt": "2026-12-22T14:41:12.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37190",
+      "url": "https://arxiv.org/abs/2612.37190",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+        "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and validation of a hybrid AI platform that integrates image preprocessing, LLM-based criteria generation, and an AI grader capable of assigning partial scores without using reference solutions. Experimental evaluation on 192 solution-expert score pairs from 60 applicants demonstrates substantial agreement between AI and expert assessments (Q = 85.9%, $κ= 0.815$). A systematic underestimation bias (-9.9%) is identified and attributed to stricter adherence to criteria, which can be mitigated by calibrating grading rules in advance. The proposed system offers a viable path toward reducing routine grading workload while achieving consistency with expert judgments in this experimental setting.",
+        "authors": [
+          "Maxim Pugachev",
+          "Kristina Popova",
+          "Ilya Karsakov",
+          "Mikhail Semenov"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CY"
+        ],
+        "submittedAt": "2026-12-22T14:40:04.000Z",
+        "updatedAt": "2026-12-22T14:40:04.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37187",
+      "url": "https://arxiv.org/abs/2612.37187",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+        "summary": "Humans can manipulate unfamiliar objects and materials despite incomplete knowledge of their physical properties. For artificial agents, achieving such flexibility remains challenging because the physics governing their behavior is often hidden, changing and different across systems. How can an agent learn enough about the physical world to act effectively beyond familiar conditions? Here we introduce a unified belief-grounded reasoning framework that uses the observed consequences of actions to refine physical beliefs and guide subsequent decisions across different physical systems. We demonstrate this capability using reconfigurable objects with more than 100 quadrillion possible loading arrangements in total, making configuration-specific training impractical. In robotic pushing, the framework achieved 97.1% success, compared with 50.0% for a separately tested geometric heuristic. When mass distribution and surface friction changed during manipulation, the robot adapted through interaction, reducing its median maximum motion-prediction error from 15.5 to 3.1 mm after load relocation while continuing towards its goal. The framework further enabled a robot to unfold a towel in just three flings by refining its physical belief, and to adapt its wiping strategy to an unfamiliar liquid, reducing the detected residue area by 99.68% after five physical passes. These findings suggest a route towards physical intelligence in which agents can act without complete knowledge of the world, continually refine their understanding through interaction, and apply that evolving knowledge across diverse physical systems through a shared reasoning mechanism.",
+        "authors": [
+          "Zhengrong Ling",
+          "Jinzhao Yang",
+          "Tsz Ki Gao",
+          "Tianci Yin",
+          "Zhenghao Huang",
+          "Jingwen Liao",
+          "Yanjing Xiao",
+          "Yifeng Tang",
+          "Hao Ren",
+          "Ruijia Zhang",
+          "Baihui You",
+          "Yajing Shen"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.RO"
+        ],
+        "submittedAt": "2026-12-22T14:38:53.000Z",
+        "updatedAt": "2026-12-22T14:38:53.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37185",
+      "url": "https://arxiv.org/abs/2612.37185",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+        "summary": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new demand peak. Under real-time pricing, the peak can fluctuate between hours on consecutive days. To mitigate these effects, this paper proposes guardrails for IoT agents on home energy gateways. First, we measure how each IoT agent selects among equally priced hours and responds to energy price changes. We use these measurements to analyze the stability of price feedback and the effect on aggregate demand. Second, we develop gateway controls that randomize EV charging among schedules of similar cost and regulate how often agents revise their plans. Third, we evaluate these controls in a software testbed with 100 simulated homes and schedules generated by two LLMs. Under time-of-use pricing, randomizing EV charging among schedules of similar cost reduces the mean daily peak demand by 13% to 31% without increasing the mean household energy cost. The randomization and replanning controls require no LLM retraining and take approximately 14 and 3 us per schedule, respectively, in our Python implementation.",
+        "authors": [
+          "Hanwen Zhang",
+          "Dusit Niyato",
+          "Yinqiu Liu",
+          "Wei Zhang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-22T14:38:35.000Z",
+        "updatedAt": "2026-12-22T14:38:35.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.37179",
+      "url": "https://arxiv.org/abs/2612.37179",
+      "collectedAt": "2026-12-23T05:54:58.365Z",
+      "data": {
+        "title": "Controlled Mechanism Migration: Joint Intervention and Polyhedral Dynamic Control",
+        "summary": "Replacing a deployed market mechanism takes a sequence of decisions while the old mechanism remains active. We study a platform that retires old-channel capacity and pays selected participants to move to a new market. Retirement lowers every waiting participant's value of staying and the payment needed to recruit a target; one paid move can then trigger unpaid moves. Since retirement persists, a migration threshold reached tomorrow may determine today's best action. We give an exact finite-horizon feedback recursion that carries these future thresholds backward when response and reward regions have finite affine boundaries and their boundary optima are attained. In a $k$-agent construction, joint control costs a factor $k$ less than either single-lever restriction. Complementary gains give an order-independent migration closure that identifies paid and organic entrants. A three-agent case shows the future-threshold choice; exact two- to eight-agent studies examine persistent migration, and a separate six-agent benchmark isolates backward propagation. Split-market first-price simulations with up to 5,137 advertisers examine composition and a specified coordination benefit.",
+        "authors": [
+          "Yusen Wu",
+          "Xiaotie Deng"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-22T14:36:13.000Z",
+        "updatedAt": "2026-12-22T14:36:13.000Z"
+      }
+    }
+  ]
+}
