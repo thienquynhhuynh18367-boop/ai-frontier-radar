@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "source": "anthropic-jobs",
+  "items": [
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5472099008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
+      "collectedAt": "2026-12-24T05:58:17.991Z",
+      "data": {
+        "title": "Applied AI Architect, Financial Institutions (FSI)",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
+        "updatedAt": "2026-12-22T18:45:32.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5515594008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+      "collectedAt": "2026-12-24T05:58:17.991Z",
+      "data": {
+        "title": "Applied AI Architect, Public Sector (National Laboratories)",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+        "updatedAt": "2026-12-22T18:10:41.000Z"
+      }
+    },
+    {
+      "source": "anthropic-jobs",
+      "sourceType": "api",
+      "externalId": "5517985008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+      "collectedAt": "2026-12-24T05:58:17.991Z",
+      "data": {
+        "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+        "updatedAt": "2026-12-22T22:00:27.000Z"
+      }
+    }
+  ]
+}
