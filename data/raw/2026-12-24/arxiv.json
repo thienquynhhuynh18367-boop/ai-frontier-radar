@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "source": "arxiv",
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41160",
+      "url": "https://arxiv.org/abs/2612.41160",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization",
+        "summary": "Large language models (LLMs) owe much of their success to internalized knowledge whose nature and scope remain poorly understood. This holds in particular for substantive argumentative knowledge - knowledge of arguments and counterarguments on controversial topics. Understanding the extent and quality of this knowledge is of particular interest as LLMs are increasingly used for argumentative tasks and for generating arguments in downstream applications, and as argumentation has also been proposed as a reasoning scaffold for improving the accuracy, transparency, and diversity of LLM outputs. Building on recent work on large-scale materialization of factual knowledge from LLMs, we present and evaluate a pipeline for recursively materializing argumentative knowledge in the form of abstract argumentation graphs, where nodes represent clusters of arguments judged to be rephrasings of one another and edges represent attacks. The materialization process is initiated by a controversial question. Through the recursive elicitation of counterarguments, we aim to explore the broader argumentative space induced by that question, including arguments concerning subsidiary issues. Applied to four questions using Llama-3.3-70B-Instruct, the pipeline yielded approximately 47,300 to 57,700 argument clusters and 100,000 to 108,900 directed attack relations per question. We investigate the growth, structure, and content of the resulting graphs. A preliminary human evaluation for one of the questions, concerning vegetarianism, suggests that the elicited arguments are generally well formed, while also highlighting challenges in identifying rephrasings and preserving attack relations during consolidation.",
+        "authors": [
+          "Martin Diller",
+          "Sarah Alice Gaggl",
+          "Yujia Hu",
+          "Abdul Rehman Huzaifa",
+          "Simon Razniewski",
+          "Doreen Straß"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-24T15:51:57.000Z",
+        "updatedAt": "2026-12-24T15:51:57.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41154",
+      "url": "https://arxiv.org/abs/2612.41154",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "GeoMo: Geometry Is Enough for Camera-Motion Recognition",
+        "summary": "Camera motion was first recognised by measuring it, with structure from motion and SLAM. On CameraBench the best of these, MegaSaM, reaches only 58.2 mAP. The field then moved to vision-language models (VLMs) fine-tuned on camera-motion questions. Since then, feed-forward 3D models have learned to recover depth and camera pose from ordinary video. Recent benchmarks also provide fine-grained labelled clips to train on. The VLMs use these tools only indirectly. They can still confuse motions distinguished by parallax. On rendered pairs that differ only in parallax, such as a pan and a truck, they answer with the look-alike twin on 34 to 41% of questions. We therefore drop the language model. GeoMo measures optical flow, point tracks and the camera trajectory of the frozen 3D model DA3, and reads them with one temporal convolution. Against eleven VLMs it is best on four benchmarks. It scores 87.8 on ShotBench camera movement, 15.6 points over the best VLM. It scores 88.9 on the held-out CineTechBench and 82.7 mAP on CameraBench, gains of 13.6 and 29.0. It confuses the twins on 12.1% of questions. It also has 9 to 22 times fewer parameters than the VLMs.",
+        "authors": [
+          "Zeteng Lin",
+          "Xihui Wu",
+          "Mengyuan Ding"
+        ],
+        "categories": [
+          "cs.CG",
+          "cs.CL",
+          "cs.CV"
+        ],
+        "submittedAt": "2026-12-24T15:47:05.000Z",
+        "updatedAt": "2026-12-24T15:47:05.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41139",
+      "url": "https://arxiv.org/abs/2612.41139",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Deslopper",
+        "summary": "It has been widely observed that LLM-generated text, even when semantically equivalent to human writing, often exhibits an uncanny divergence from it. Such generated text could lead to a cognitive overload for an unfamiliar cold reader to decipher and appreciate the meaning (if any) in the generated text. Practitioners use the term \\textit{\\textbf{slop}} to loosely describe this distinct quality of AI-generated prose. While there are several commercial tools claiming to detect AI slop, given their black-box and non-interpretable nature, we argue and demonstrate that these tools can sometimes be unreliable in their detection. We argue that such detection attempts are fundamentally flawed as slop is not an intrinsic property of a text; rather, slop depends on the perceived mismatch between the passage and the conventions of its intended setting. E.g. same terminology such `load-bearing', `provenance', `gating', etc. that is often used in code reviews can appear out of place in a pure mathematics paper. Detecting and quantifying slop therefore requires an explicit reference corpus for the relevant domain and task to serve as a baseline.",
+        "authors": [
+          "Siva Rajesh Kasa",
+          "Santhosh Kumar Kasa",
+          "Owais Makroo"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-24T15:38:20.000Z",
+        "updatedAt": "2026-12-24T15:38:20.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41090",
+      "url": "https://arxiv.org/abs/2612.41090",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
+        "summary": "Artificial Intelligence (AI) systems increasingly support cognitive tasks, raising the challenge of designing systems that augment rather than replace human reasoning. We investigate this challenge by drawing on critical questions (CQs): cognitive tools from argumentation theory that support human reasoners by identifying potential weaknesses in arguments. Rather than producing judgments on users' behalf, our approach supports reflective reasoning by suggesting CQs while leaving the evaluation itself to the user. We report a three-phase experiment (N=201) examining whether suggesting CQs improves argument strength assessment and whether this improves participants' ability to formulate CQs independently. Results show that critical questioning significantly improves argument strength assessment, whether formulated by users or suggested by the system. However, participants struggled to formulate CQs on their own, with only 38.13% of their initial questions being critical. Moreover, interacting with suggested CQs produced no clear improvement in the ability to generate CQs, with only small gains observed among participants with higher education. These findings suggest critical questioning is an effective tool for argument evaluation, but learning to formulate such questions independently remains difficult. More broadly, our findings support the design of AI systems that guide rather than replace human judgment, an approach that may help foster reasoned discussion, improve fallacy detection, and increase resilience to misinformation.",
+        "authors": [
+          "Blanca Calvo Figueras",
+          "Ramon Ruiz-Dolz",
+          "Clara Seyfried",
+          "Rodrigo Agerri"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.HC"
+        ],
+        "submittedAt": "2026-12-24T15:03:32.000Z",
+        "updatedAt": "2026-12-24T15:03:32.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41080",
+      "url": "https://arxiv.org/abs/2612.41080",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Clarification Timing under a Fixed Search Budget",
+        "summary": "Top-leading solutions for deep search let an agent issue many searches on behalf of a user and return a grounded answer, and increasingly let it ask a clarifying question when a request admits several readings. The agent must then decide when to ask: before the first search, or after a round of exploration, on the presumption that what it finds will make the question better informed. Whether this presumption holds matters, because searches and user turns are both metered, and exploration draws on the same budget that later has to find the evidence for the reading the user holds. However, a search queries the corpus and not the user. When the agent and the user share a prior over readings, search results show which readings have retrievable evidence and say nothing about which one the user means. In end-to-end evaluations the moment of asking changes together with the model, the question and the number of searches, so its effect stays confounded. To solve this problem, we present Onset, a controlled protocol that moves one yes/no clarifying question along a fixed search budget and holds everything else constant, using real ambiguous questions, a static corpus of real web-search snippets, a preset oracle answerer and exact evaluation over the hidden intent. On 792 test questions with four searches, asking first raises success from 0.283 to 0.446, and asking after three searches gives up 0.016 of this gain, all of it through lost evidence. With a free question and a uniform prior the loss is no longer detectable at eight searches, and in an exploratory subgroup analysis it reverses for questions with four or more readings. The experiment involves no language model and no human, and characterizes the decision rather than any deployed agent. Our protocol also provides insigh",
+        "authors": [
+          "Zhimei Chen",
+          "Mu Chen"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.IR"
+        ],
+        "submittedAt": "2026-12-24T14:51:07.000Z",
+        "updatedAt": "2026-12-24T14:51:07.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41077",
+      "url": "https://arxiv.org/abs/2612.41077",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "FactorLLM1.0 Technical Report",
+        "summary": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriented training data from three complementary sources: financial research reports, public factor libraries with operator documentation, and backtest-screened distillation from strong language models. We use supervised fine-tuning (SFT) to adapt Qwen3.8-27B. To evaluate both factor-mining knowledge and the quality of generated factors, we present FactorLLM-Benchmark, built from our data and our Alpha-Kernel backtesting engine. The benchmark measures basic knowledge, answer completeness and explainability, and factor performance under full, incremental, and standalone evaluation. Small-data experiments show that several 200-example variants improve over the base model on important benchmark dimensions, although the strongest API model remains ahead on the reported aggregate metrics. These results motivate broader controlled experiments on data composition and post-training. We release the fine-tuned model weights and FactorLLM-Benchmark.",
+        "authors": [
+          "Yuehan Jin",
+          "Ziyang Xu",
+          "Kaiqi Zhong",
+          "Xiyuan Zhang",
+          "Gaochen Wu",
+          "Junhui Liu",
+          "Dingbin Huang",
+          "Hengyu Zhang",
+          "Yu Lei",
+          "Ze Gong",
+          "Dongting Xie",
+          "Zixiao Zhao",
+          "Junqing He",
+          "Yi Pang",
+          "Zhiyi Chen",
+          "Min Yang"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-24T14:48:38.000Z",
+        "updatedAt": "2026-12-24T14:48:38.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41075",
+      "url": "https://arxiv.org/abs/2612.41075",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+        "summary": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains. Recent audits show that it often can, both from items derived from the deleted entry and from retained entries that support the same fact. Whether this residue calls for more complete dependency tracking or for a broader deletion scope is a decision every memory system has to make. Yet existing audits measure recovery on stores in which the support for the deleted fact is fixed by the data, so it remains unclear how much of the residue a complete cascade over the dependencies can remove. In this work, we present Remnant, a controlled audit that sets the independent support of each deleted fact by design, applies deletion policies that differ only in which items they touch, and compares recovery with the full and the empty store, which splits the residue into copy, lineage and inferential residue. On 200 fictional users with one 27B open-weight model, a complete cascade removes every copy, and without independent support the deleted value is never recovered. With a single retained entry that names a well-known landmark, which almost identifies the city by design, the deleted city is still recovered in 98.5% of requests by a reader told to give its best guess. Recomputed summaries sometimes write the city back, and an LLM audit that asks one yes-or-no question per retained item does not lower city recovery. Our findings also provide insights into deletion semantics for agent memory beyond dependency tracking, and code, full implementation and res",
+        "authors": [
+          "Zhimei Chen",
+          "Mu Chen"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CR"
+        ],
+        "submittedAt": "2026-12-24T14:47:52.000Z",
+        "updatedAt": "2026-12-24T14:47:52.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41074",
+      "url": "https://arxiv.org/abs/2612.41074",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+        "summary": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks.",
+        "authors": [
+          "Bohao Liao",
+          "Boyu Deng",
+          "Qipeng Song",
+          "Jin Cao",
+          "Jieling Wang",
+          "Jingchao Wang"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-24T14:47:46.000Z",
+        "updatedAt": "2026-12-24T14:47:46.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41065",
+      "url": "https://arxiv.org/abs/2612.41065",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+        "summary": "Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on the risk of missing the event. Making such intervals adapt to per-query difficulty requires estimating how far each boundary may deviate outward, typically by training an auxiliary regressor. We show that generative grounders already carry this signal. Sampling the same query multiple times produces a distribution over timestamps whose per-boundary spread estimates the required outward expansion. Building on this observation, we propose Conformal Temporal Grounding (ConfTG), a training-free framework with distribution-free, finite-sample risk guarantees. Specifically, ConfTG calibrates the expansion on calibration data via conformal risk control so that the expected recall exceeds a prescribed level. The validity of this guarantee rests entirely on the calibration step, and a poor spread estimate may widen the intervals but cannot compromise the bound. Experiments confirm that the realized risk matches every prescribed level within split-to-split variation and that the resulting intervals remain practically informative at modest overhead.",
+        "authors": [
+          "Ao Li",
+          "Yongxin Ge",
+          "Huijun Liu",
+          "Shuanghong Huang",
+          "Heng Zhao",
+          "Joey Tianyi Zhou"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ],
+        "submittedAt": "2026-12-24T14:42:37.000Z",
+        "updatedAt": "2026-12-24T14:42:37.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41057",
+      "url": "https://arxiv.org/abs/2612.41057",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Nesterov Policy Optimization",
+        "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+        "authors": [
+          "Yuzhong Zhao",
+          "Lingjie Jiang",
+          "Yilin Jia",
+          "Xun Wu",
+          "Daixuan Cheng",
+          "Tengchao Lv",
+          "Zhiliang Peng",
+          "Shaohan Huang",
+          "Li Dong",
+          "Lei Cui",
+          "Furu Wei"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-24T14:32:00.000Z",
+        "updatedAt": "2026-12-24T14:32:00.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41054",
+      "url": "https://arxiv.org/abs/2612.41054",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
+        "summary": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restoration in hybrid recurrent architectures. We present \\textbf{DualGate}, an adaptive early-stopping framework that separates redundancy detection from correctness prediction through selective key-value (KV) cache probing. The first gate monitors representation drift, relative KV norm, and page-level cache similarity for sustained signs of redundancy; only then does the second gate activate a learned, read-only probe that queries the KV cache of full-attention layers to predict whether stopping would yield a correct answer. DualGate ends reasoning only when both gates agree, avoiding trial decoding and state rollback. In offline replay on Qwen3.5-9B (using checkpoints subsampled by completed trace length), the three-probe ensemble saves 72.1\\%, 43.1\\%, and 13.8\\% of total tokens on GSM8K, MATH-500, and AIME, with paired 95\\% accuracy-delta lower bounds exceeding $-1$ percentage point on each benchmark. In a separate live test on 16 paired problems at a 2K cap, DualGate yields a $1.59\\times$ speedup.",
+        "authors": [
+          "Deyu Kong",
+          "Ping Yu"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-24T14:30:06.000Z",
+        "updatedAt": "2026-12-24T14:30:06.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41038",
+      "url": "https://arxiv.org/abs/2612.41038",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Explaining Large Entities in Entity Matching",
+        "summary": "Entity matching decides which records describe the same real-world entity. Matchers link records transitively, so one wrong link can merge two organisations into one large entity that a data steward must explain. We cast this as a counterfactual question, namely which small set of shared values would have to be absent for the entity to fall apart into consistent parts, and we check each explanation by hiding those values from the matcher. Our explainer, LEX-CF, reports the values on the weakest cut of the matcher's links, weighed by counting the fields two records agree on, by querying the matcher or by a graph neural network. On seeded copy errors, chained over-merges and the matcher's own over-merges, with a rule matcher and a learned matcher on synthetic and public data, counting is the most robust choice, querying costs far more without gains, and the graph neural network is the most accurate on synthetic data but transfers poorly. A strong LLM groups records better than either explainer but cites only part of the evidence, and our check makes the values it cites reproduce its split, at some cost in accuracy. The matcher's own over-merges, which mostly hide a single record, remain hard for every method we test.",
+        "authors": [
+          "Muhammed Abdul Majeed Ameen",
+          "Balaji Ganesan",
+          "Abhishek Seth",
+          "Devbrat Sharma",
+          "Avirup Saha",
+          "Somashekar Naganna"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-24T14:17:34.000Z",
+        "updatedAt": "2026-12-24T14:17:34.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41035",
+      "url": "https://arxiv.org/abs/2612.41035",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+        "summary": "In Weight Space Programming, a large language model writes a program that computes a weight update. To assess the potential of this approach for efficient and stable robot learning, we test how well edits transfer across tasks and which skills the robot retains. We study a program that edits one visual projection in a vision-language-action policy. It uses the projection's original output on a clean image as the target for a perturbed image of the same state. Our experiments with SmolVLA and X-VLA on LIBERO and Meta-World distinguish reuse of the editing rule from reuse of the update itself. Under camera rotation, SmolVLA succeeds in 59.6% of trials before editing and 58.0% with an update from other tasks. Running the same program on each task's images raises success to 77.7%. With one joint edit per visual change, success rises in seven of eight settings on tasks that supply no calibration images. In three of those seven, success falls on clean images. Under blur, however, one X-VLA edit restores 21 of 32 lost successes and retains all 32 successes on clean images. A shared update can thus reduce the need for task-specific observations, but its value depends on which skills the robot retains.",
+        "authors": [
+          "Hankyeol Kim",
+          "Jinwoo Park",
+          "Woojun Lee",
+          "Jaeik Park",
+          "Pilsung Kang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.RO"
+        ],
+        "submittedAt": "2026-12-24T14:15:06.000Z",
+        "updatedAt": "2026-12-24T14:15:06.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41034",
+      "url": "https://arxiv.org/abs/2612.41034",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast",
+        "summary": "Large speech recognizers are trained without explicit phonetic knowledge. We test whether such knowledge adds to what Whisper has learned from data, using the Korean lenis-aspirated-fortis contrast in read speech. In Seoul Korean, the lenis-aspirated distinction is shifting from voice onset time (VOT), the cue that separates stop categories in many languages, to the fundamental frequency (F0) of the following vowel. Confusions within this series made up at most 1.01% of Whisper's character errors, so correcting all of them would lower the character error rate by at most 0.13 percentage points. A large language model that corrects the transcript without the audio fixed about half of them. In a forced-choice task on resynthesized speech, three pretrained Whisper models gave F0 more weight than VOT, the order reported for Seoul listeners. Supplying the category as an auxiliary task or F0 as an input in fine-tuning whisper-small on 10 hours of speech did not detectably lower the targeted error rates; in three training runs per condition, the decision intervals excluded relative reductions above 4.6%, and thus the 20% reduction set in advance as the smallest effect of interest. Forced-choice scoring needs no training and no listeners; applied to any recognizer that assigns probabilities to transcripts, it measures how much weight the recognizer gives a cue before the cue is supplied as knowledge.",
+        "authors": [
+          "Joon Park",
+          "Geonhwi Hwang"
+        ],
+        "categories": [
+          "cs.CL",
+          "eess.AS"
+        ],
+        "submittedAt": "2026-12-24T14:15:02.000Z",
+        "updatedAt": "2026-12-24T14:15:02.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41022",
+      "url": "https://arxiv.org/abs/2612.41022",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+        "summary": "TypeSafe's System-1 model, Jev, matches frontier large language models (LLMs) on System-1 decision tasks at much lower cost and latency. We study LLM2Jev -- how to adapt a pretrained LLM on labeled tasks into a single-pass Jev model to maximize typed decision quality without autoregressive decoding. Since an LLM's accuracy often relies on autoregressive token-by-token reasoning, we ask whether such reasoning can be distilled into fast intuition, i.e., how Jev makes decisions. To this end, we propose Self Decision Distillation (SDD), where an LLM distills its own reasoning into a Jev student initialized from itself with minimal and effective architectural changes. SDD trains the student with (i) a cross-entropy loss over options via a lightweight scoring head and (ii) an auxiliary, option-conditioned next-token prediction loss supervised by self-generated reasoning rationales via the original pretrained language modeling head (discarded at inference). Moreover, an information bottleneck via an attention mask couples rationale supervision with decision readout, leading to better representations for decision making than label-only supervision. Across multiple System-1 benchmarks, SDD improves data efficiency and final performance over label-only fine-tuning and alternative reasoning distillation baselines. Notably, our SDD-fine-tuned Qwen3-4B-Jev surpasses much larger zero-shot frontier LLMs on the LLM game benchmark Orak, while being on average $\\sim 40\\times$ faster and $\\sim 284\\times$ cheaper in end-to-end serving than the second-best, GPT-6.2 Sol.",
+        "authors": [
+          "Haobo Fu",
+          "Weiming Liu",
+          "Zhengcheng Wang",
+          "Hanlin Yang",
+          "Xinzhe Ni",
+          "Liang Zhu",
+          "Zhe Ni",
+          "Wentao Zhou",
+          "Baofeng Zhang",
+          "Liwen Zhu",
+          "Wenkai Fang",
+          "Yingsha Xie",
+          "Xiliang Zhang",
+          "Xianliang Wang",
+          "Jiahao Wu",
+          "Zihang Ma",
+          "Xincheng Yao",
+          "Haitong Ma",
+          "Stefano V. Albrecht",
+          "Shumin Deng",
+          "Li Shen",
+          "Shuai Li",
+          "Jialin Liu",
+          "Kai Li",
+          "Junliang Xing",
+          "Fangyun Zhou",
+          "Minwen Deng",
+          "Qiang Fu",
+          "Wei Yang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-24T14:09:50.000Z",
+        "updatedAt": "2026-12-24T14:09:50.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41020",
+      "url": "https://arxiv.org/abs/2612.41020",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+        "summary": "When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise values can miss redundancy that emerges only across larger sets. Existing methods retrieve memories using recency, importance, and relevance, page information between active context and external memory, and link memory notes. However, they remain limited in certifying whether a fixed-size selection preserves task information carried jointly across messages. We introduce Certified Escalation (CE), which uses a certificate to establish when a fixed-size selection maximizes retained task information. We first characterize a hierarchy of surface, pairwise, and joint queries that guides CE to detect redundancy through pairwise comparisons, check representatives with a joint certificate, and trigger a targeted audit upon rejection. Under exact queries, acceptance guarantees optimality for monotone submodular objectives, while auditing recovers an optimum on the analyzed recap and disjoint copy-plus-recap families. With prompted judges, the same check provides a practical stopping test for language agents. We further separate selection omission from compression loss under a shared word budget, showing why compression alone cannot recover information lost during selection. Across controlled tasks and agent benchmarks, CE improves answer accuracy and evidence retention over query-agnostic compression.",
+        "authors": [
+          "Guoquan Qi",
+          "Zhilin He",
+          "Hongming Zhang",
+          "Bo Xu"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-24T14:07:27.000Z",
+        "updatedAt": "2026-12-24T14:07:27.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41017",
+      "url": "https://arxiv.org/abs/2612.41017",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+        "summary": "Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion. To address these limitations, we propose \\method{}, a structured multi-agent debate framework that shifts debate from exchanging complete reasoning trajectories to reasoning about verifiable epistemic components. Specifically, outputs from agents with complementary roles are organized into structured fields, such as an answer, assumptions, or skeptical points or boundary conditions, with each populated field represented as one epistemic component node. Based on these components, a graph-construction agent organizes potential relationships among these components into an Epistemic Conflict Graph, where conflict edges are associated with explicit rationales describing their underlying causes. Guided by this graph, \\method{} identifies conflict-related edges and their associated components, enabling targeted verification only within these regions rather than re-verifying complete reasoning trajectories. Experiments across six reasoning benchmarks and two backbone models show that \\method{} consistently improves reasoning performance and supports more reliable answer correction through localized verification.",
+        "authors": [
+          "Qiqi Wan",
+          "Jingyun Zhang",
+          "Hao Peng",
+          "Li Sun",
+          "Zhenhao Huang",
+          "Na Han",
+          "Cunli Mao",
+          "Min He",
+          "Hui Lin"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-24T14:06:39.000Z",
+        "updatedAt": "2026-12-24T14:06:39.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41016",
+      "url": "https://arxiv.org/abs/2612.41016",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+        "summary": "Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to these changes insufficiently assessed. We introduce EvolvingResearch, a multi-turn benchmark that supports fair, turn-by-turn comparisons of deep research agents' ability to adapt to evolving user requirements across 4 scenarios motivated by real-world research needs. Building on DRACO tasks and their original rubrics, we structure task requirements and apply predefined update rules to construct 150 multi-turn research tasks spanning 543 annotated turns, covering (1) deepening, (2) requirement withdrawal, (3) direction switching, and (4) mixed scenarios. Each task pairs a predefined user-query sequence shared across agents with turn-specific criteria for evaluating each complete report along 3 dimensions: (1) continuing requirement satisfaction, (2) newly applicable requirement satisfaction, and (3) scope compliance. Experiments with 5 frontier models in a shared ReAct harness reveal incomplete and uneven adaptation. Model strengths vary across scenarios and evaluation dimensions, while scope compliance is a shared weakness, particularly in direction switching. Turn-level analyses further show that satisfaction of continuing requirements can decline as tasks change, and previously satisfied requirements may go unmet when users return to them. We make EvolvingResearch and its evaluation code available at https://github.com/zjukg/EvolvingResearch to support systematic analysis of adaptation failures that single-turn evaluation alone does not readily reveal.",
+        "authors": [
+          "Xiangjin Hu",
+          "Shaoxiong Yang",
+          "Yibo Fan",
+          "Jun Xu",
+          "Mengshu Sun",
+          "Xingyu Lu",
+          "Wen Zhang",
+          "Huajun Chen",
+          "Jun Zhou"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-24T14:06:36.000Z",
+        "updatedAt": "2026-12-24T14:06:36.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.41014",
+      "url": "https://arxiv.org/abs/2612.41014",
+      "collectedAt": "2026-12-25T05:53:36.953Z",
+      "data": {
+        "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
+        "summary": "A watermark is a signal embedded in a record to help verify its origin or integrity. A file read inserted to mark a coding agent's log also changes what the agent sees. Which successful repairs would have failed after the read? We show that two ways of pairing runs can preserve both policies and the joint law of test outcomes, yet assign losses to complementary sets of successful histories. Under squared loss, Bayes risk for prediction from both runs is nonincreasing in history length, whereas minimax regret for attribution from the baseline alone is nondecreasing. We compute sharp bounds on failure risk by bicausal optimal transport for 612 pairs of six-step review policies on 34 selected SWE-bench Verified issues. We fix each pair's outcome table at its value under shared random draws. Histories whose failure risk can lie on either side of the pair's mean account for 22.45% of baseline success probability. Requiring a margin of five percentage points on both sides reduces this share to 1.48%.",
+        "authors": [
+          "Xiaoyu Li",
+          "Penghao Jiang",
+          "Bokang Zeng",
+          "Zheng Gao",
+          "Zhicheng Bao",
+          "Jiaojiao Jiang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.SE"
+        ],
+        "submittedAt": "2026-12-24T14:06:19.000Z",
+        "updatedAt": "2026-12-24T14:06:19.000Z"
+      }
+    }
+  ]
+}
