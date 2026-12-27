@@ -4,11 +4,11 @@
     {
       "source": "github-search",
       "status": "success",
-      "lastAttemptAt": "2026-12-26T05:46:41.757Z",
-      "lastSuccessAt": "2026-12-26T05:46:41.757Z",
-      "receivedCount": 358,
-      "acceptedCount": 288,
-      "itemCount": 288,
+      "lastAttemptAt": "2026-12-27T05:37:58.372Z",
+      "lastSuccessAt": "2026-12-27T05:37:58.372Z",
+      "receivedCount": 359,
+      "acceptedCount": 290,
+      "itemCount": 290,
       "carriedCount": 0,
       "consecutiveFailures": 0,
       "errorCodes": [],
@@ -23,50 +23,50 @@
         {
           "id": "agent:page-1",
           "received": 50,
-          "accepted": 42,
-          "rejected": 8,
+          "accepted": 43,
+          "rejected": 7,
           "requests": 1
         },
         {
           "id": "rag:page-1",
+          "received": 50,
+          "accepted": 44,
+          "rejected": 6,
+          "requests": 1
+        },
+        {
+          "id": "mcp:page-1",
           "received": 50,
           "accepted": 46,
           "rejected": 4,
           "requests": 1
         },
         {
-          "id": "mcp:page-1",
-          "received": 50,
-          "accepted": 43,
-          "rejected": 7,
-          "requests": 1
-        },
-        {
           "id": "ai-coding:page-1",
           "received": 50,
-          "accepted": 41,
-          "rejected": 9,
+          "accepted": 42,
+          "rejected": 8,
           "requests": 1
         },
         {
           "id": "llm:page-1",
           "received": 50,
-          "accepted": 45,
-          "rejected": 5,
+          "accepted": 46,
+          "rejected": 4,
           "requests": 1
         },
         {
           "id": "large-language-model:page-1",
-          "received": 8,
-          "accepted": 8,
+          "received": 9,
+          "accepted": 9,
           "rejected": 0,
           "requests": 1
         },
         {
           "id": "enterprise-ai:page-1",
           "received": 50,
-          "accepted": 47,
-          "rejected": 3,
+          "accepted": 46,
+          "rejected": 4,
           "requests": 1
         }
       ]
@@ -74,11 +74,11 @@
     {
       "source": "hacker-news",
       "status": "success",
-      "lastAttemptAt": "2026-12-26T05:46:41.757Z",
-      "lastSuccessAt": "2026-12-26T05:46:41.757Z",
-      "receivedCount": 192,
-      "acceptedCount": 138,
-      "itemCount": 137,
+      "lastAttemptAt": "2026-12-27T05:37:58.372Z",
+      "lastSuccessAt": "2026-12-27T05:37:58.372Z",
+      "receivedCount": 198,
+      "acceptedCount": 149,
+      "itemCount": 149,
       "carriedCount": 0,
       "consecutiveFailures": 0,
       "errorCodes": [],
@@ -106,8 +106,8 @@
         },
         {
           "id": "mcp",
-          "received": 25,
-          "accepted": 25,
+          "received": 26,
+          "accepted": 26,
           "rejected": 0,
           "requests": 1
         },
@@ -120,22 +120,22 @@
         },
         {
           "id": "openai",
-          "received": 12,
-          "accepted": 12,
-          "rejected": 0,
-          "requests": 1
-        },
-        {
-          "id": "anthropic",
           "received": 10,
           "accepted": 10,
           "rejected": 0,
           "requests": 1
         },
         {
+          "id": "anthropic",
+          "received": 12,
+          "accepted": 12,
+          "rejected": 0,
+          "requests": 1
+        },
+        {
           "id": "claude",
-          "received": 25,
-          "accepted": 25,
+          "received": 30,
+          "accepted": 30,
           "rejected": 0,
           "requests": 1
         }
@@ -143,12 +143,12 @@
     },
     {
       "source": "arxiv",
-      "status": "success",
-      "lastAttemptAt": "2026-12-26T05:46:41.757Z",
-      "lastSuccessAt": "2026-12-26T05:46:41.757Z",
+      "status": "empty",
+      "lastAttemptAt": "2026-12-27T05:37:58.372Z",
+      "lastSuccessAt": "2026-12-27T05:37:58.372Z",
       "receivedCount": 100,
-      "acceptedCount": 36,
-      "itemCount": 36,
+      "acceptedCount": 0,
+      "itemCount": 0,
       "carriedCount": 0,
       "consecutiveFailures": 0,
       "errorCodes": [],
@@ -156,31 +156,29 @@
         {
           "id": "cs-ai-cl-lg",
           "received": 100,
-          "accepted": 36,
-          "rejected": 64,
+          "accepted": 0,
+          "rejected": 100,
           "requests": 1
         }
       ]
     },
     {
       "source": "openai",
-      "status": "anomaly",
-      "lastAttemptAt": "2026-12-26T05:46:41.757Z",
-      "lastSuccessAt": "2026-12-23T05:54:58.365Z",
+      "status": "empty",
+      "lastAttemptAt": "2026-12-27T05:37:58.372Z",
+      "lastSuccessAt": "2026-12-27T05:37:58.372Z",
       "receivedCount": 723,
-      "acceptedCount": 2,
-      "itemCount": 98,
-      "carriedCount": 98,
-      "consecutiveFailures": 3,
-      "errorCodes": [
-        "item_count_drop"
-      ],
+      "acceptedCount": 0,
+      "itemCount": 0,
+      "carriedCount": 0,
+      "consecutiveFailures": 0,
+      "errorCodes": [],
       "queryStats": [
         {
           "id": "product",
           "received": 220,
-          "accepted": 2,
-          "rejected": 218,
+          "accepted": 0,
+          "rejected": 220,
           "requests": 1
         },
         {
@@ -215,12 +213,12 @@
     },
     {
       "source": "anthropic",
-      "status": "empty",
-      "lastAttemptAt": "2026-12-26T05:46:41.757Z",
-      "lastSuccessAt": "2026-12-26T05:46:41.757Z",
+      "status": "success",
+      "lastAttemptAt": "2026-12-27T05:37:58.372Z",
+      "lastSuccessAt": "2026-12-27T05:37:58.372Z",
       "receivedCount": 651,
-      "acceptedCount": 0,
-      "itemCount": 0,
+      "acceptedCount": 1,
+      "itemCount": 1,
       "carriedCount": 0,
       "consecutiveFailures": 0,
       "errorCodes": [],
@@ -228,8 +226,8 @@
         {
           "id": "sitemap",
           "received": 651,
-          "accepted": 0,
-          "rejected": 651,
+          "accepted": 1,
+          "rejected": 650,
           "requests": 1
         }
       ]
@@ -237,9 +235,9 @@
     {
       "source": "anthropic-jobs",
       "status": "empty",
-      "lastAttemptAt": "2026-12-26T05:46:41.757Z",
-      "lastSuccessAt": "2026-12-26T05:46:41.757Z",
-      "receivedCount": 736,
+      "lastAttemptAt": "2026-12-27T05:37:58.372Z",
+      "lastSuccessAt": "2026-12-27T05:37:58.372Z",
+      "receivedCount": 738,
       "acceptedCount": 0,
       "itemCount": 0,
       "carriedCount": 0,
@@ -248,9 +246,9 @@
       "queryStats": [
         {
           "id": "ai-pm-fde-applied-ai",
-          "received": 736,
+          "received": 738,
           "accepted": 0,
-          "rejected": 736,
+          "rejected": 738,
           "requests": 1
         }
       ]
