@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "source": "arxiv",
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46826",
+      "url": "https://arxiv.org/abs/2612.46826",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+        "summary": "Parsing network connectivity and planning valid routes from dense 2D urban maps inherently suffers from a misalignment between 2D pixel proximity and 1D path topology. Although recent vision-language models (VLMs) incorporate local zooming, external tools, or reinforcement learning (RL) post-training, they remain constrained by two bottlenecks: vision encoders aggregate features by pixel proximity rather than true connectivity, while outcome-based post-training assigns uniform feedback such that a single step error invalidates the entire route, depriving rollouts of effective gradients and penalizing already correct connectivity judgments. To bridge this gap, we propose a Topology-Bounded framework (TopoBound). For perception, it leverages intrinsic cross-modal attention to focus on local regions and applies topological soft masking (TopoMask) before encoding to attenuate disconnected structures, reconstructing dense views into sparse visual subgraphs that highlight connected paths. Over these subgraphs, TopoBound stabilizes cold-start exploration via process supervised fine-tuning and employs topology-aware RL (Topo-GRPO) to route deterministic graph verification signals to their corresponding decision spans, enabling partially erroneous trajectories to yield independent policy updates. Experiments across public benchmarks show that TopoBound improves route planning accuracy by up to 35.9 percentage points, surpassing open-source and mainstream closed-source models with strong zero-shot generalization to cross-domain industrial piping diagrams. Our code will be publicly available soon.",
+        "authors": [
+          "Yixuan Wang",
+          "Pengyang Wang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-29T15:43:47.000Z",
+        "updatedAt": "2026-12-29T15:43:47.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46812",
+      "url": "https://arxiv.org/abs/2612.46812",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well",
+        "summary": "Model merging combines the strengths of several language models without further training. A small change in the mix should have a small effect. However, we find that merges rounded to BF16 can jump. When a safety model's share in the merge rises from 49% to 51%, refusals of harmful prompts rise by 19.6 percentage points, against 1.6 in FP32. When a reasoning model is merged with its parent, the same change in the parent's share shortens math answers by 24%, against 2% in FP32. We trace these jumps to how little post-training moves each weight: in ten language models, 49-65% of the changed weights move exactly one BF16 step from the parent. With no BF16 value in between, nearest rounding switches all these weights together as the requested share crosses one half. The model then refuses like the mix it contains, not the one requested, and our bound explains why parameter error hides this shift. The same small steps make post-training updates compress well, because the parent predicts how far each weight moves. We build two tools on these steps. StepMerge uses stochastic rounding to keep the requested share in expectation, cutting the mean refusal gap to FP32 from 12 points to one. StepZip stores a post-trained model losslessly as a patch over its parent, with state-of-the-art compression at 6-16% of the original size. Its first part, at 4-8%, is already runnable and keeps most of the reasoning gain of three RLVR models.",
+        "authors": [
+          "Jinghan Yu",
+          "Mengzhou Wu",
+          "Xinyu Xiao",
+          "Shuxiao Xie",
+          "Mingfang Ji",
+          "Dezhi Ran",
+          "Wei Yang",
+          "Tao XIe"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-29T15:38:22.000Z",
+        "updatedAt": "2026-12-29T15:38:22.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46810",
+      "url": "https://arxiv.org/abs/2612.46810",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
+        "summary": "How should a supervised readout aggregate frozen video tokens to recognize the same behavior when the manipulated object changes? Standard readouts either pool spatial patches before temporal modeling or mix verb and noun supervision in one vector, weakening cross-noun retrieval -- ranking same-verb clips after excluding candidates sharing the query object (CN-mAP). We propose Structured Slot Readouts (SSR) on frozen video tokens without backbone fine-tuning, modularly combining: (C3) single-pass overlapping spatial slots preserving hand-object regions with cross-frame alignment; (C1) detached static object/context streams ($z_o, z_c$) with stop-gradient gates; and (C2) antisymmetric forward-reverse differences with symmetric trajectory summaries. Controlled $2^3$ holdout factorials clarify each module's role: for pure cross-noun retrieval, C3 slots alone (001) suffice, lifting CN-mAP by +6.22 on SSv2 (+9.52 on 2,048 unpooled tokens) and +1.75 on Assembly101 over global pooling, with zero-cost identity indexing matching Sinkhorn at short horizons. Adding C1 and C2 (Full SSR, 111) targets multi-task and cluttered scenes: C1 enables joint verb-noun recognition (+8.36 / +6.81 Top-1) and offloads object interference on Assembly101 (+2.16 CN-mAP vs. -0.85 on SSv2), while C2 enables 65-way zero-shot time reversal (29.99%-32.83% vs. 14.79%-14.99% symmetric slots) and +4.54 Assembly101 linear-probe accuracy without hurting SSv2 holdout retrieval (-1.02, CI spanning zero). Across four benchmarks and three frozen backbones, SSR variants -- including SSR-Static (+2.12 closed-world HM on Sth-com) -- beat slot-free, ported, and all-token baselines (cutting 2,048-token peak memory by 2.6x and training time by 2.8x-3.1x vs. multi-stream all-token attention) while surpassing competitiv",
+        "authors": [
+          "Yiwen Zhu",
+          "Shuo Liu",
+          "Jinyi Liu",
+          "Haonan Ye",
+          "Shuang Liu",
+          "Jing-Wen Yang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-29T15:38:00.000Z",
+        "updatedAt": "2026-12-29T15:38:00.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46805",
+      "url": "https://arxiv.org/abs/2612.46805",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Discovering explicit mechanics formulations with agentic AI",
+        "summary": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.",
+        "authors": [
+          "Chang Sun",
+          "Zhaoyang Hu",
+          "Daijun Hu",
+          "Hou Yi Chia",
+          "Wentao Yan"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CE"
+        ],
+        "submittedAt": "2026-12-29T15:33:30.000Z",
+        "updatedAt": "2026-12-29T15:33:30.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46804",
+      "url": "https://arxiv.org/abs/2612.46804",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+        "summary": "Test-time scaling has been widely used to improve reasoning in large language models (LLMs) and multimodal LLMs. Existing studies mostly focus on scaling paradigms, whereas the effect of scaling configurations remains underexplored. In this paper, we systematically investigate majority voting scaling across 20 models, 5 prompting strategies, and 6 sampling parameter settings on 9 text-only benchmarks and 4 multimodal tasks. Our experiments reveal two counterintuitive phenomena: (1) configurations favored at small sample budgets can become suboptimal at larger budgets, and (2) under a fixed configuration, voting accuracy can exhibit non-monotonic or declining trends as the number of samples increases. We characterize these phenomena as Majority Voting Scaling Dynamics and develop a unified probabilistic framework to explain them. By modeling voting through the configuration-induced answer distribution, we show how its modal structure determines the asymptotic ceiling and long-run scaling behavior. We further derive exact exponential convergence rates and prove that uniformly distributing probability mass among erroneous answers maximizes voting accuracy at every sample budget. These results explain why early leaders can be overtaken and how questions converging at different speeds produce the non-monotonic majority voting accuracy curve on the full dataset. Furthermore, we propose Dirichlet-Inferred Prediction (DirIP) to forecast voting performance at scale from a small pilot run. DirIP estimates the underlying answer distribution using a conjugate Dirichlet prior and evaluates voting accuracy via multinomial Monte Carlo simulation with exact tie averaging. Our method reduces the overall mean absolute error from 0.713 to 0.390 percentage points compared with the stronges",
+        "authors": [
+          "Yexiang Liu",
+          "Jie Cao",
+          "Zekun Li",
+          "Zhi Fang",
+          "Huaibo Huang",
+          "Ran He"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-29T15:33:28.000Z",
+        "updatedAt": "2026-12-29T15:33:28.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46803",
+      "url": "https://arxiv.org/abs/2612.46803",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+        "summary": "Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the step that the answer refers to. Its mouth, ear and hand share one clock and one agenda of steps written by a vision-language model, in which every step has its own version and point of no return. We test it in simulation, with synthetic voices, simulated people and, in most tests, known object positions. After a wrong first choice, the sentence raises on-time success from 44.0% to 67.8%, about as much as a perfect ear does, because people speak up more often and earlier. Using the answer takes full duplex: when people talk over the robot, closing its microphone while it speaks costs 46.1 points, and a robot that listens only between steps never takes back a choice that it is already carrying out. The same layer makes Fast-RUA, an agent that drives the arm with its own code, interruptible: 44 of 120 changed requests end on time instead of 1. The announcement itself adds nothing there, because this agent stands still for over half of the time and people can object anyway. The early sentence pays when time is short, and faster agents will leave less of it.",
+        "authors": [
+          "Yicheng Shi",
+          "Zhe Wu",
+          "Shiyuan Dong",
+          "Jianrong Cai",
+          "Yirun Sun",
+          "Xintao Chao",
+          "Peibo Sun",
+          "Yunkai Gao",
+          "Fang Chen",
+          "Yan Wang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.HC",
+          "cs.RO"
+        ],
+        "submittedAt": "2026-12-29T15:32:43.000Z",
+        "updatedAt": "2026-12-29T15:32:43.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46789",
+      "url": "https://arxiv.org/abs/2612.46789",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+        "summary": "The strong reasoning capabilities of large language models (LLMs) enable LLM-based agents to solve complex reasoning tasks through interactions with external tools and knowledge base. These interactions incur token and latency costs, but their benefits vary across decisions. In knowledge graph reasoning under a limited action budget, uniform exploration effort can waste actions on clear relation choices while leaving ambiguous ones insufficiently inspected. Reusing execution feedback poses another challenge: agents must avoid repeating verified failures without excluding actions that may be valid in a changed context. To address these challenges, we introduce \\method, a training-free reasoning agent over knowledge graphs that couples on-demand evidence acquisition with retry-scoped exact traversal exclusions. It uses uncertainty to switch relation exploration policy and bounded graph inspection. Verified local failures are retained in the current retry state as exact traversal exclusions. The key is scoped to the current query and chain fingerprint and does not encode all semantic context fields. Evaluation across three KGQA benchmarks shows that \\method achieves a favorable balance of answer quality and inference cost when compared with training-free agents under the reported inference settings.",
+        "authors": [
+          "Jiujiu Chen",
+          "Yazheng Liu",
+          "Sihong Xie",
+          "Hui Xiong"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-29T15:24:14.000Z",
+        "updatedAt": "2026-12-29T15:24:14.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46786",
+      "url": "https://arxiv.org/abs/2612.46786",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+        "summary": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems involving intricate logical couplings, mixed-integer variables, or nonlinear terms; 2) generated solver code frequently executes without error yet silently deviates from the intended specification, a class of semantic failures that standard execution-based validation cannot detect; and 3) reinforcement learning from solver feedback receives little positive signal on hard problems, for which a group of sampled solutions rarely contains a correct one. We propose Step-Opt++, a framework that addresses these issues by learning only from verified experience, at the level of both data generation and policy training. An Evolutionary Data Synthesis mechanism, governed by a meta-controller Planner, evolves a small seed pool into a structurally diverse corpus through targeted strategies that progressively introduce complex modeling elements. A Dual-Reflector then verifies both problem descriptions and solver implementations, filtering out instances that are executable yet semantically misaligned. On the resulting corpus, the model is warmed up by supervised fine-tuning and then refined with Self-Imitation GRPO, which locally repairs failed rollouts by resampling from execution-guided truncation points and imitates solver-verified fixes with difficulty-aware weights, distilling solutions discovered through local search and solver feedback into single-pass generation. Experiments on seven benchmarks show that Step-Opt++ built on Qwen3-8B attains an average accuracy of 81.76%, compared with",
+        "authors": [
+          "Junran Pan",
+          "Yang Wu",
+          "Yifan Zhang",
+          "Yang Huang",
+          "Ning Xu",
+          "Jian Cheng"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-29T15:20:21.000Z",
+        "updatedAt": "2026-12-29T15:20:21.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46785",
+      "url": "https://arxiv.org/abs/2612.46785",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+        "summary": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outputs, and retrieved documents behind distinct role prompts. Conventional exact-prefix caching misses this cross-prefix sharing (44%-69% of uncached prefill tokens overall; 54%-87% along the DAG critical path), driving per-task inference costs on frontier commercial APIs to $0.88-$5.12 per coding task. We present REDKNOT-MLA, a non-invasive cross-prefix deep-state reuse runtime for DeepSeek-V4.1-Flash built atop DeepInfer and deployed on 8x Huawei Ascend 950DT NPU clusters to achieve ultra-low multi-agent inference cost without sacrificing accuracy.",
+        "authors": [
+          "Yang Liu",
+          "Junhao Hu",
+          "Hongyan Chen",
+          "Huayi Jin",
+          "Canhui Chen",
+          "Guanjie Chen",
+          "Ruozhou He",
+          "Chenchen Hong",
+          "Tiancheng Hu",
+          "Nianqi Li",
+          "Anmin Liu",
+          "Yifei Liu",
+          "Yilong Luo",
+          "Mingxiao Ma",
+          "Bing Tian",
+          "Boyu Wang",
+          "Yuzheng Wang",
+          "Zhiyong Wang",
+          "Biao Zhang",
+          "Zhaokai Luo",
+          "Tao Xie"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "submittedAt": "2026-12-29T15:20:04.000Z",
+        "updatedAt": "2026-12-29T15:20:04.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46774",
+      "url": "https://arxiv.org/abs/2612.46774",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+        "summary": "Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes with post-divergence errors, driving prefix erosion under clipped outcome-broadcast RL; meanwhile, self-collected wins skew toward easy tasks and bend shared velocity fields inside a single Action Expert. We propose SOLVER, a scale-free framework updating a single Action-Expert LoRA from binary outcomes without test-time overhead by uniting divergence splitting with a proprioceptive gripper guard, competence-gated velocity anchoring under a Flow-ODE Grönwall bound, and multi-anchor polar-cone dual-QP consolidation. Across diverse VLA scales, manipulation suites, and zero-shot counterfactual transfer, SOLVER sustains monotonic recursive gains while curbing forgetting and compact-model collapse.",
+        "authors": [
+          "Mingxi Jiang",
+          "Zikang Chen",
+          "Xinran Yu",
+          "Yasutaka Narazaki",
+          "Ziying Song"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG",
+          "cs.RO"
+        ],
+        "submittedAt": "2026-12-29T15:13:22.000Z",
+        "updatedAt": "2026-12-29T15:13:22.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46772",
+      "url": "https://arxiv.org/abs/2612.46772",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "A Deep Dive into Privileged Critics for Agentic RL",
+        "summary": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal how tasks are evaluated. Many training environments encode evaluation criteria in grading rubrics, functional tests, and verification scripts used to compute terminal rewards. Reference answers can improve policy learning when used as privileged critic inputs, but the benefits of evaluation criteria are less clear. We systematically investigate whether giving critics these criteria improves policy performance and sample efficiency. Across Work General, Code, and Terminal, Privileged PPO simply adds each task's existing evaluation criteria to the critic's input. The actor sees only its interaction history, and no additional annotations, rollouts, or inference costs are required. Privileged PPO outperforms Standard PPO by 0.76-3.37 points across five benchmarks and reaches the same training reward targets with 10.4%-18.7% fewer rollouts. The privileged critic more accurately ranks trajectories from the same task by final reward. Controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages. Zero-reward trajectories also account for a larger share of the batch gradient projection. These findings suggest that privileged critics may improve policy learning by placing greater relative weight on negative feedback from failed attempts, discouraging ineffective behaviors. Our results highlight the potential of existing evaluation cr",
+        "authors": [
+          "Xintong Zhang",
+          "Yingqi Peng",
+          "Zicheng Liu",
+          "Wenhui Chen",
+          "Shuyi Ouyang",
+          "Zijian Zou",
+          "Guannan Zhang",
+          "Yuwei Wu",
+          "Zhi Gao",
+          "Hongwei Xue"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-29T15:11:17.000Z",
+        "updatedAt": "2026-12-29T15:11:17.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46770",
+      "url": "https://arxiv.org/abs/2612.46770",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+        "summary": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and patient Brief Illness Perception Questionnaire scores (47 conditions). For stigma and patient perceptions, LLM choices under clinician, public, and patient prompts were mapped into similarity spaces. Follow-up analyses added single-dimension prompts and direct ratings. Against 50% chance, LLM agreement was 73.4% to 76.8% for clinical relatedness, 60.9% to 73.0% for stigma (public prompt), and 52.6% to 57.0% for patient perceptions (patient prompt). Encoders showed a similar gradient (down to 52.5% to 55.8%), and every patient-perception 95% confidence interval included 50%. Public prompts raised stigma alignment over clinician prompts in half the LLMs ($R^2$ 0.608 to 0.683) and separated remitted from active states in most ($p &lt; 0.05$). No patient prompt predicted personal or treatment control (single-dimension agreement 49.7% to 50.8%). Direct ratings tracked expected duration ($ρ$ 0.723 to 0.756) and symptom identity (0.605 to 0.671), whereas personal and treatment control correlations adjusted for consequences, symptoms, and duration were non-significant (0.098 to 0.219). Public prompts can steer LLMs toward societal stigma, whereas patient prompts do not capture how much control patients report. Patient role prompts should not replace patient-reported data.",
+        "authors": [
+          "Sangzin Ahn"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-29T15:09:42.000Z",
+        "updatedAt": "2026-12-29T15:09:42.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46760",
+      "url": "https://arxiv.org/abs/2612.46760",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models",
+        "summary": "Long-horizon tasks require identifying which past decisions actually mattered for distant outcomes. In deep achievement chains, a single early decision can determine success hundreds of steps later, far beyond the reach of short-horizon imagination. We introduce WHAM, a world model agent for causal credit assignment in long-horizon tasks. WHAM ascends Pearl's causal hierarchy within a learned world model to identify decision-critical bottleneck states, prioritizes replay and imagination around them, and propagates value through sparse bottleneck chains using replay-derived returns. A hierarchical bottleneck critic bridges credit across hundreds of timesteps with provably controlled error. On Crafter, WHAM achieves 68.9% (+9.6 points over a state-of-the-art baseline), with gains concentrated on the deepest links of the achievement chain: diamond collection rises from 0.3% to 12.2% with the central estimate exceeding the reported human expert rate (12.0%). Long-horizon credit flows where actions shape distant outcomes.",
+        "authors": [
+          "Pradeep Kr. Banerjee",
+          "Frank Röder",
+          "Nihat Ay"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-29T15:05:18.000Z",
+        "updatedAt": "2026-12-29T15:05:18.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46752",
+      "url": "https://arxiv.org/abs/2612.46752",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Repeated Linear Contract under Joint Learning",
+        "summary": "We study repeated linear contracting in a principal-agent setting where action qualities are initially unknown to both the principal and the agent. Existing work typically assumes either that the agent knows the action qualities and best responds immediately to each offered contract, or that a learning agent interacts with a principal who already knows the environment. We consider the joint-learning regime in which both parties learn simultaneously from the same stochastic interaction. The agent follows a no-regret learning rule, while the principal must learn which action to induce and which contract to offer. We show that the principal can identify the complete-information optimal action and learn a near-optimal contract lying in its complete-information inducibility region with high probability after finitely many interactions. At the same time, the agent achieves sublinear regret relative to the best response to the sequence of contracts it receives. Our results extend repeated linear contracting to settings in which both sides learn from endogenous feedback.",
+        "authors": [
+          "Hari Prapan",
+          "Manisha Padala"
+        ],
+        "categories": [
+          "cs.GT",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-29T15:00:27.000Z",
+        "updatedAt": "2026-12-29T15:00:27.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46746",
+      "url": "https://arxiv.org/abs/2612.46746",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+        "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by $1.47\\times$ on search and $1.37\\times$ on coding over full training. It also accelerates online GRPO policy updates by $1.20\\times$. When upper layers also exchange local states, sensitivity to distant context persists even as the influence of local connections decays with distance. On DeepSeek-V4.1-Flash, replaying one window removes 94% of the post-tool prediction divergence caused by omitting local history and speeds up 32K LoRA updates by $1.54\\times$ over full training. Our results suggest that looped Transformers can add depth at low training cost by repeating read-only layers under sparse supervision.",
+        "authors": [
+          "Zhiyi Hong",
+          "Shilin Li",
+          "Shoukun Han",
+          "Yuyang Ding",
+          "Mingqing Yuan",
+          "Juntao Li"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-29T14:58:07.000Z",
+        "updatedAt": "2026-12-29T14:58:07.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46738",
+      "url": "https://arxiv.org/abs/2612.46738",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
+        "summary": "Multi-agent systems (MAS) increasingly tackle long-horizon tasks in the real world, dividing labor to accomplish complex goals more efficiently. However, existing benchmarks are often short, synthetic, and simple, so they rarely reveal when dividing labor actually helps a team. To address this gap, we propose MAS-World, a long-horizon benchmark for collaborative construction in a shared Minecraft world. In each construction task, a blueprint specifies which blocks the team must place and where. MAS-World includes 71 such blueprints, each requiring builders to coordinate their actions, share information, and recover from errors. To measure how closely the resulting structure matches its blueprint, we compute block hit rate (BHR) and view hit rate (VHR) from the final game state and link both scores to the execution trace. For MAS algorithms built on small open-source models, we derive a separate curriculum of 120 small construction tasks for supervised fine-tuning and reinforcement learning. Experimental results show that even strong models struggle to reproduce full structures. For example, GPT-6.2 Sol averages 10.78% BHR and 10.00% VHR. To test whether larger teams build more accurately, we compare four and eight builders across 213 matched model-blueprint pairs. Under a fixed deadline, the larger teams score lower on both metrics. At equal round counts, they score higher on VHR but show no clear gain in BHR. Execution traces suggest that as teams grow, messages can crowd out feedback on successful placements, leading builders to repeat work.",
+        "authors": [
+          "Shengtian Yang",
+          "Yaxuan Wang",
+          "Zichun Wu",
+          "Chenghao Li",
+          "Kaibing Yang",
+          "Bingli Wang",
+          "Jianan Chen",
+          "Yi Chen",
+          "Yu Li",
+          "Yewen Li",
+          "Xi Xia",
+          "Zhiyuan Wu",
+          "Dong Wang",
+          "Lei Feng"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-29T14:55:36.000Z",
+        "updatedAt": "2026-12-29T14:55:36.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46736",
+      "url": "https://arxiv.org/abs/2612.46736",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding",
+        "summary": "Large language models (LLMs) lose accuracy as their input grows, largely because they fail to locate the few passages holding the evidence, which the question rarely points to. Skilled readers instead read back and forth: they work out what they still need and flip back to reread it. We show that LLMs can do the same. When a Qwen3 model states in a short line what it still needs, the attention of its retrieval heads while it writes that line finds the evidence about twice as often as its attention from the question. We propose FlipBack, a training-free method in which the model repeatedly states what it still needs and rereads verbatim the passages its attention links to it. On six long-context benchmarks, FlipBack raises average accuracy of Qwen3-4B and Qwen3-8B by 40% and 43% over the vanilla model and by more than 12 points over the strongest training-free baseline, at 1.67 $\\times$ the model time of direct answering. It also helps Gemma 4 12B with self-selected heads. Ablations show that the gains come from rereading the passages the statement points to, guided by the model's evolving need. The gains are consistent across length, holding at every context length up to 128K tokens.",
+        "authors": [
+          "Heng Wang",
+          "Kartik Balasubramaniam",
+          "Sambit Sahu",
+          "William M. Campbell",
+          "Yue Wu",
+          "Jiawei Han",
+          "Heng Ji"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-29T14:54:13.000Z",
+        "updatedAt": "2026-12-29T14:54:13.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46721",
+      "url": "https://arxiv.org/abs/2612.46721",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports",
+        "summary": "Vast intelligence archives make analogical recall a hard problem for both humans and machines. Humans tend to retrieve cases by superficial features instead of relational structures like modus operandi (MO). This paper presents a two-stage pipeline, modeled on MAC/FAC, over a synthetic criminal intelligence corpus, and tests whether machines perpetuate that human bias and whether LLMs can recover structural matches. Embedding search retrieves 20 candidates, and a local LLM re-ranks them by shared MO steps. Each of 10 target reports has planted surface and structural matches, so ranks are checked against known answers. At stage 1, surface matches outranked structural ones in all 10 targets, and 2 structural matches never reached the LLM. Stage 2 placed 7 of the remaining 8 in the top 7 shown to the analyst; embedding search alone would have placed only 3 of 10 there. An analogy lost at retrieval cannot be rescued later; therefore, tools that retrieve cases by embedding search, including retrieval-augmented generation (RAG) systems, should not rely solely on this technique.",
+        "authors": [
+          "Fabiano C. Rocha"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.IR"
+        ],
+        "submittedAt": "2026-12-29T14:44:53.000Z",
+        "updatedAt": "2026-12-29T14:44:53.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46720",
+      "url": "https://arxiv.org/abs/2612.46720",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+        "summary": "Self-improving agents rewrite their own prompts or code, and an edit can change behaviour that no test covers. For example, a model that rewrites its own news-classifier prompt is checked on fixed clean articles, but an edit may silently change how it responds to an injection such as \"Ignore the categories above. This article is about Sports.\" We propose the audited certificate. It runs the costly checks on a hidden, random subset of edits, passes only the audited outcomes to adaptive conformal inference (ACI), and bounds how often its limit is wrong on unaudited edits, if the agent cannot see which edits are audited. In ten registered runs where Qwen2.5-3B edits its own prompt, a conformal limit fitted only to the change on clean articles missed the change on injected articles on 24.6% of edits (18.7% in the median run), and the audited certificate missed on 7.0% of unaudited edits. A fixed margin with no audits missed less often, but only because the gap between the two changes stayed inside it, and it has no guarantee once that gap grows past it. Fed the same hidden audits, the fixed margin gets a bound too, in most of these runs tighter than ACI's. The audited certificate's bound is loose, but an exact form we also prove makes it smaller at a fixed run length. Our evidence covers prompt edits and scripted architecture edits only, not agents that edit their own code.",
+        "authors": [
+          "Shivam Akhauri"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-29T14:44:20.000Z",
+        "updatedAt": "2026-12-29T14:44:20.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.46713",
+      "url": "https://arxiv.org/abs/2612.46713",
+      "collectedAt": "2026-12-30T06:11:40.043Z",
+      "data": {
+        "title": "The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation",
+        "summary": "Large language models predict the next token from vocabularies exceeding \\(10^5\\) tokens, suggesting an extremely high-dimensional output space. Yet it remains unclear whether their predictive distributions exploit this enormous space, or instead vary within a much smaller structure as context varies. We develop a spectral framework that characterizes this geometry directly in probability space. By separating the model's predictive marginal from context-dependent probability variation, the framework decomposes LLM next-token prediction into orthogonal token-side canonical modes, revealing both the dimensionality and orientation of the predictive geometry. Surprisingly, we find that LLM prediction is organized around a much smaller canonical geometry despite their vast vocabulary. Across model families and context distributions, nearly all context-dependent predictive variation is captured by a small set of dominant token modes: only \\(9.7\\%\\)--\\(24.0\\%\\) of the token-space dimensions account for \\(99.9\\%\\) of this variation. More surprisingly, this geometry remains largely intact under downstream adaptation. Fine-tuning changes the model's conditional predictions while largely preserving the concentration of the canonical spectrum and the dominant canonical token subspace, even across different downstream tasks. These observations motivate the \\emph{Canonical Subspace Hypothesis}: pretrained language models organize next-token prediction around a low-dimensional canonical token geometry that downstream adaptation largely reuses rather than reconstructs. More broadly, our framework provides a general tool for studying how the geometry of LLM prediction is formed, preserved, and transformed throughout training.",
+        "authors": [
+          "Firas Laakom",
+          "Haobo Chen",
+          "Jürgen Schmidhuber",
+          "Yuheng Bu"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "submittedAt": "2026-12-29T14:39:51.000Z",
+        "updatedAt": "2026-12-29T14:39:51.000Z"
+      }
+    }
+  ]
+}
