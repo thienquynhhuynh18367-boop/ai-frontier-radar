@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "source": "arxiv",
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.48712",
+      "url": "https://arxiv.org/abs/2612.48712",
+      "collectedAt": "2026-12-31T06:10:50.303Z",
+      "data": {
+        "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
+        "summary": "The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language explanations, but introduce risks related to hallucinations and limited traceability. Retrieval-Augmented Generation can mitigate some of these risks by grounding generation in external medical knowledge. In this work, we propose TRIAGE, a modular framework for explainable clinical decision support combining traditional Machine Learning models and feature-based explainers with a generative enhancer and a selector governing the final output. The selector abstains when the available evidence is insufficient or conflicting. We evaluate TRIAGE on five healthcare classification datasets, comparing black-boxes, local explainers, and enhancer configurations. Our results show that traditional Machine Learning models provide more reliable predictions and explanations. Traditional black-box models achieve stronger performance on the disease class than LLM- or RAG-based enhancers, reaching a best average F1-score of 0.673 compared with 0.476. Sensitivity and ablation analyses further show that the selector regulates the contribution of the different components: stricter enhancer consistency requirements generally shift the system toward the traditional pipeline, while removing this criterion increases enhancer exposure and can reduce predictive performance.",
+        "authors": [
+          "Lorenzo Mannocci",
+          "Francesca Naretto",
+          "Anna Monreale"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "submittedAt": "2026-12-30T15:58:12.000Z",
+        "updatedAt": "2026-12-30T15:58:12.000Z"
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceType": "api",
+      "externalId": "2612.48709",
+      "url": "https://arxiv.org/abs/2612.48709",
+      "collectedAt": "2026-12-31T06:10:50.303Z",
+      "data": {
+        "title": "Cache Once, Adapt Loops in Looped Diffusion Language Models",
+        "summary": "Looped diffusion language models run a shared block of layers for several loops within each denoising step. Their default decoder restarts the loops at every step and keeps a cache for every loop, although consecutive steps differ by only a few tokens. We find that the remedy of autoregressive looped models, fewer loops reading the deepest cache, fails here: tokens restarted from noise gain much less from that cache than tokens continuing from the previous step, and may even be harmed. We therefore propose COAL (Cache Once, Adapt Loops), a training-free decoder that carries loop states across steps, keeps one cache copy per layer, and adds loops only when the states have not settled, judged by their change or by the surprisal of newly committed tokens. For models converted from autoregressive ones, whose committed tokens encode the next token, COAL instead caches the first two loops without carrying states. A short probe of three model properties configures COAL for a new model. Across the evaluated Basil and ALoDLM settings on mathematical reasoning and code generation, pooled accuracy differences range from -0.9 to +0.5 points; on language modeling with LDLM, per-token loss changes by at most 0.003. COAL reduces sequential layers on both block-wise families and KV storage on all three. Code is available at https://github.com/CodeFernVoyager/COAL.",
+        "authors": [
+          "Qi Lu",
+          "Wenrui Zhu",
+          "Yiran Zhu",
+          "Zilin Li",
+          "Xuran Wang",
+          "Chuhan Song",
+          "Yucheng Zhao",
+          "Wei Yang",
+          "Wencheng Ye",
+          "Yinqiao Lu",
+          "Xiaopeng Tan",
+          "David Yuanda Gan",
+          "Zitao Su",
+          "Yuhua Jiang"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "submittedAt": "2026-12-30T15:57:52.000Z",
+        "updatedAt": "2026-12-30T15:57:52.000Z"
+      }
+    }
+  ]
+}
